@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#152337">
+  <title>Laboratorio codeless · Testing avanzado</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <script defer src="assets/lab-data.js"></script>
+  <script defer src="assets/lab.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="identity" href="index.html"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span> Testing avanzado</a>
+      <span class="course">UIDE · 1-SIN-6A</span>
+    </div>
+  </header>
+  <main class="wrap main">
+    <a class="backlink" href="index.html">← Volver al dashboard</a>
+    <div class="hero compact">
+      <div>
+        <h1>Laboratorio codeless</h1>
+        <p>Construye una prueba del cotizador de AA2 y comprueba el precio y el plazo esperados.</p>
+      </div>
+    </div>
+    <div class="split lab-grid">
+      <section class="panel">
+        <h2>Cotizador AA2</h2>
+        <form data-quote-form>
+          <div id="quote-fields" class="form-grid"></div>
+          <button class="button secondary" type="submit" data-cotizar>Calcular cotización</button>
+        </form>
+        <div id="quote-result" class="quote-summary" data-request="0" aria-live="polite" data-state="idle">
+          <div><span>Precio total</span><strong data-total>—</strong></div>
+          <div><span>Días hábiles</span><strong data-days>—</strong></div>
+        </div>
+      </section>
+      <section class="panel">
+        <h2>Flujo de prueba</h2>
+        <p class="subtle">Configura la entrada en el cotizador y declara aquí los dos resultados esperados.</p>
+        <form id="flow-fields">
+          <div class="form-grid">
+            <label class="full">Nombre del flujo
+              <input id="flow-name" type="text" value="Cotización insular" required>
+            </label>
+            <label>Precio esperado (centavos)
+              <input id="expected-cents" type="number" min="0" step="1" value="2900" required>
+            </label>
+            <label>Días hábiles esperados
+              <input id="expected-days" type="number" min="0" step="1" value="4" required>
+            </label>
+          </div>
+        </form>
+        <div class="toolbar lab-actions">
+          <button class="button primary" type="button" id="flow-execute">Ejecutar prueba</button>
+          <button class="button secondary" type="button" id="flow-export">Exportar JSON</button>
+          <label class="button secondary import-button">Importar JSON
+            <input id="flow-file" type="file" accept=".json,application/json">
+          </label>
+        </div>
+        <p id="flow-result" class="notice" role="status">Lista para ejecutar.</p>
+      </section>
+    </div>
+  </main>
+  <footer class="wrap footer">Evaluación en Contacto con el Docente · Universidad Internacional del Ecuador</footer>
+</body>
+</html>

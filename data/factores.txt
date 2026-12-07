@@ -1,0 +1,5 @@
+Zona: Quito, Sierra, Costa, Amazonia, Insular
+Peso: P1, P2, P3, P4, P5
+Servicio: Economico, Estandar, Prioritario, Expreso, Programado
+Embalaje: Propio, Caja, Fragil
+Seguro: No, Si

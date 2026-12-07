@@ -1,0 +1,14 @@
+{
+  "currency": "USD",
+  "hourlyRate": 18,
+  "runsPerWeek": 8,
+  "manualMinutesPerRun": 18,
+  "avoidableEscapes": 4,
+  "valuePerEscapedDefect": 65,
+  "sensitivityRuns": [4, 8, 16],
+  "tools": {
+    "codeless": { "setupHours": 10, "maintenanceHoursPerMonth": 1.2, "reviewerMinutesPerRun": 3, "monthlyToolBudget": 0 },
+    "jasmine": { "setupHours": 15, "maintenanceHoursPerMonth": 1.8, "reviewerMinutesPerRun": 2, "monthlyToolBudget": 0 },
+    "selenium": { "setupHours": 18, "maintenanceHoursPerMonth": 2.5, "reviewerMinutesPerRun": 4, "monthlyToolBudget": 0 }
+  }
+}

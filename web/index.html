@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#152337">
+  <meta name="description" content="Evidencias reproducibles de la evaluación final de testing avanzado de UIDE.">
+  <title>Dashboard de calidad · Testing avanzado</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <script defer src="assets/results.js"></script>
+  <script defer src="assets/dashboard.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="identity" href="index.html"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span> Testing avanzado</a>
+      <span class="course">UIDE · 1-SIN-6A</span>
+    </div>
+  </header>
+  <main class="wrap main" id="contenido">
+    <div class="hero">
+      <div>
+        <div class="sample-note" id="run-stamp">Evaluación en Contacto con el Docente</div>
+        <h1>Dashboard de calidad</h1>
+        <p>Búsqueda binaria y cotizador. Resultados del pipeline, pruebas combinatorias y pronósticos por módulo.</p>
+      </div>
+      <a class="button primary" href="lab.html">Abrir laboratorio codeless <span aria-hidden="true">↗</span></a>
+    </div>
+    <nav class="tabs" aria-label="Secciones del dashboard">
+      <a href="#resumen" data-view="resumen">Resumen</a>
+      <a href="#metricas" data-view="metricas">Métricas</a>
+      <a href="#combinatoria" data-view="combinatoria">Combinatoria</a>
+      <a href="#confiabilidad" data-view="confiabilidad">Confiabilidad</a>
+      <a href="#comparacion" data-view="comparacion">Comparación</a>
+    </nav>
+    <p class="notice" id="state" role="status">Cargando resultados de la última ejecución…</p>
+    <noscript><p class="notice">Activa JavaScript para consultar los resultados e interactuar con las pruebas.</p></noscript>
+    <section class="view" id="view-resumen" aria-label="Resumen" hidden></section>
+    <section class="view" id="view-metricas" aria-label="Métricas" hidden></section>
+    <section class="view" id="view-combinatoria" aria-label="Combinatoria" hidden></section>
+    <section class="view" id="view-confiabilidad" aria-label="Confiabilidad" hidden></section>
+    <section class="view" id="view-comparacion" aria-label="Comparación" hidden></section>
+  </main>
+  <footer class="wrap footer">
+    <span>Evaluación en Contacto con el Docente · Universidad Internacional del Ecuador</span>
+    <a href="https://github.com/Evasquez09/testing-avanzado-uide">Código fuente en GitHub ↗</a>
+  </footer>
+</body>
+</html>

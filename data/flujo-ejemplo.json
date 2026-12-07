@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "id": "Cotización insular",
+  "pasos": [
+    { "accion": "seleccionar", "campos": { "Zona": "Insular", "Peso": "P5", "Servicio": "Expreso", "Embalaje": "Fragil", "Seguro": "Si" } },
+    { "accion": "cotizar" },
+    { "accion": "verificar", "campo": "totalCentavos", "igual": 2900 },
+    { "accion": "verificar", "campo": "diasHabiles", "igual": 4 }
+  ]
+}

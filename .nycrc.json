@@ -1,0 +1,7 @@
+{
+  "include": ["src/legacy/busquedaBinaria.js", "src/legacy/cotizador.cjs", "src/catalog.cjs"],
+  "extension": [".js", ".cjs"],
+  "all": true,
+  "reporter": ["json", "json-summary", "text", "html"],
+  "report-dir": "reports/coverage"
+}

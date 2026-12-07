@@ -1,0 +1,3352 @@
+{
+  "version": 1,
+  "generated": "2026-12-07T18:03:36.341Z",
+  "node": "v22.23.5",
+  "stages": [
+    {
+      "id": "static",
+      "name": "Análisis estático · ESLint",
+      "state": "passed",
+      "durationMs": 458.88020000000006
+    },
+    {
+      "id": "testing",
+      "name": "Jasmine, contratos y cobertura Istanbul",
+      "state": "passed",
+      "durationMs": 770.4046000000001
+    },
+    {
+      "id": "mutation",
+      "name": "Mutación · StrykerJS",
+      "state": "passed",
+      "durationMs": 10746.3519
+    },
+    {
+      "id": "metrics",
+      "name": "Estabilidad, duración y detección",
+      "state": "passed",
+      "durationMs": 1560.1605
+    },
+    {
+      "id": "combinations",
+      "name": "Combinatoria y priorización",
+      "state": "passed",
+      "durationMs": 333.83250000000044
+    },
+    {
+      "id": "codeless",
+      "name": "Codeless y estudio Jasmine/WebDriver",
+      "state": "passed",
+      "durationMs": 17263.4022
+    },
+    {
+      "id": "reliability",
+      "name": "Modelo predictivo de confiabilidad",
+      "state": "passed",
+      "durationMs": 464.40100000000166
+    }
+  ],
+  "suite": {
+    "passed": 24,
+    "total": 24
+  },
+  "metrics": {
+    "specs": [
+      {
+        "title": "[búsqueda/contrato] el intervalo progresa y solo lee índices válidos",
+        "module": "búsqueda",
+        "kind": "contrato",
+        "complexity": 8,
+        "control": false,
+        "runs": 5,
+        "passed": 5,
+        "failed": 0,
+        "flaky": false,
+        "statuses": [
+          "passed",
+          "passed",
+          "passed",
+          "passed",
+          "passed"
+        ],
+        "medianMs": 1,
+        "p95Ms": 1,
+        "meanMs": 1
+      },
+      {
+        "title": "[búsqueda/unitaria] vacío",
+        "module": "búsqueda",
+        "kind": "unitaria",
+        "complexity": 1,
+        "control": false,
+        "runs": 5,
+        "passed": 5,
+        "failed": 0,
+        "flaky": false,
+        "statuses": [
+          "passed",
+          "passed",
+          "passed",
+          "passed",
+          "passed"
+        ],
+        "medianMs": 0,
+        "p95Ms": 0.7999999999999998,
+        "meanMs": 0.2
+      },
+      {
+        "title": "[búsqueda/unitaria] punto medio",
+        "module": "búsqueda",
+        "kind": "unitaria",
+        "complexity": 1,
+        "control": false,
+        "runs": 5,
+        "passed": 5,
+        "failed": 0,
+        "flaky": false,
+        "statuses": [
+          "passed",
+          "passed",
+          "passed",
+          "passed",
+          "passed"
+        ],
+        "medianMs": 0,
+        "p95Ms": 0.7999999999999998,
+        "meanMs": 0.2
+      },
+      {
+        "title": "[búsqueda/unitaria] extremo izquierdo",
+        "module": "búsqueda",
+        "kind": "unitaria",
+        "complexity": 1,
+        "control": false,
+        "runs": 5,
+        "passed": 5,
+        "failed": 0,
+        "flaky": false,
+        "statuses": [
+          "passed",
+          "passed",
+          "passed",
+          "passed",
+          "passed"
+        ],
+        "medianMs": 0,
+        "p95Ms": 0,
+        "meanMs": 0
+      },
+      {
+        "title": "[búsqueda/unitaria] extremo derecho",
+        "module": "búsqueda",
+        "kind": "unitaria",
+        "complexity": 1,
+        "control": false,
+        "runs": 5,
+        "passed": 5,
+        "failed": 0,
+        "flaky": false,
+        "statuses": [
+          "passed",
+          "passed",
+          "passed",
+          "passed",
+          "passed"
+        ],
+        "medianMs": 0,
+        "p95Ms": 0,
+        "meanMs": 0
+      },
+      {
+        "title": "[búsqueda/unitaria] solitario presente",
+        "module": "búsqueda",
+        "kind": "unitaria",
+        "complexity": 1,
+        "control": false,
+        "runs": 5,
+        "passed": 5,
+        "failed": 0,
+        "flaky": false,
+        "statuses": [
+          "passed",
+          "passed",
+          "passed",
+          "passed",
+          "passed"
+        ],
+        "medianMs": 0,
+        "p95Ms": 0,
+        "meanMs": 0
+      },
+      {
+        "title": "[búsqueda/unitaria] solitario ausente",
+        "module": "búsqueda",
+        "kind": "unitaria",
+        "complexity": 1,
+        "control": false,
+        "runs": 5,
+        "passed": 5,
+        "failed": 0,
+        "flaky": false,
+        "statuses": [
+          "passed",
+          "passed",
+          "passed",
+          "passed",
+          "passed"
+        ],
+        "medianMs": 0,
+        "p95Ms": 0,
+        "meanMs": 0
+      },
+      {
+        "title": "[búsqueda/unitaria] par, izquierda",
+        "module": "búsqueda",
+        "kind": "unitaria",
+        "complexity": 1,
+        "control": false,
+        "runs": 5,
+        "passed": 5,
+        "failed": 0,
+        "flaky": false,
+        "statuses": [
+          "passed",
+          "passed",
+          "passed",
+          "passed",
+          "passed"
+        ],
+        "medianMs": 0,
+        "p95Ms": 0,
+        "meanMs": 0
+      },
+      {
+        "title": "[búsqueda/unitaria] par, derecha",
+        "module": "búsqueda",
+        "kind": "unitaria",
+        "complexity": 1,
+        "control": false,
+        "runs": 5,
+        "passed": 5,
+        "failed": 0,
+        "flaky": false,
+        "statuses": [
+          "passed",
+          "passed",
+          "passed",
+          "passed",
+          "passed"
+        ],
+        "medianMs": 0,
+        "p95Ms": 0.7999999999999998,
+        "meanMs": 0.2
+      },
+      {
+        "title": "[búsqueda/unitaria] ausencia interior",
+        "module": "búsqueda",
+        "kind": "unitaria",
+        "complexity": 1,
+        "control": false,
+        "runs": 5,
+        "passed": 5,
+        "failed": 0,
+        "flaky": false,
+        "statuses": [
+          "passed",
+          "passed",
+          "passed",
+          "passed",
+          "passed"
+        ],
+        "medianMs": 0,
+        "p95Ms": 0.7999999999999998,
+        "meanMs": 0.2
+      },
+      {
+        "title": "[búsqueda/unitaria] ausencia superior",
+        "module": "búsqueda",
+        "kind": "unitaria",
+        "complexity": 1,
+        "control": false,
+        "runs": 5,
+        "passed": 5,
+        "failed": 0,
+        "flaky": false,
+        "statuses": [
+          "passed",
+          "passed",
+          "passed",
+          "passed",
+          "passed"
+        ],
+        "medianMs": 0,
+        "p95Ms": 0,
+        "meanMs": 0
+      },
+      {
+        "title": "[búsqueda/unitaria] fracciones finitas",
+        "module": "búsqueda",
+        "kind": "unitaria",
+        "complexity": 1,
+        "control": false,
+        "runs": 5,
+        "passed": 5,
+        "failed": 0,
+        "flaky": false,
+        "statuses": [
+          "passed",
+          "passed",
+          "passed",
+          "passed",
+          "passed"
+        ],
+        "medianMs": 0,
+        "p95Ms": 0,
+        "meanMs": 0
+      },
+      {
+        "title": "[búsqueda/contrato] duplicados, índice entero y entrada intacta",
+        "module": "búsqueda",
+        "kind": "contrato",
+        "complexity": 1,
+        "control": false,
+        "runs": 5,
+        "passed": 5,
+        "failed": 0,
+        "flaky": false,
+        "statuses": [
+          "passed",
+          "passed",
+          "passed",
+          "passed",
+          "passed"
+        ],
+        "medianMs": 1,
+        "p95Ms": 1,
+        "meanMs": 1
+      },
+      {
+        "title": "[búsqueda/contrato] consumidor valida entradas y aísla sus datos",
+        "module": "búsqueda",
+        "kind": "contrato",
+        "complexity": 1,
+        "control": false,
+        "runs": 5,
+        "passed": 5,
+        "failed": 0,
+        "flaky": false,
+        "statuses": [
+          "passed",
+          "passed",
+          "passed",
+          "passed",
+          "passed"
+        ],
+        "medianMs": 0,
+        "p95Ms": 0,
+        "meanMs": 0
+      },
+      {
+        "title": "[búsqueda/propiedad] equivalencia con búsqueda lineal",
+        "module": "búsqueda",
+        "kind": "propiedad",
+        "complexity": 1,
+        "control": false,
+        "runs": 5,
+        "passed": 5,
+        "failed": 0,
+        "flaky": false,
+        "statuses": [
+          "passed",
+          "passed",
+          "passed",
+          "passed",
+          "passed"
+        ],
+        "medianMs": 11,
+        "p95Ms": 11,
+        "meanMs": 10.8
+      },
+      {
+        "title": "[búsqueda/propiedad] éxito garantizado al elegir un elemento presente",
+        "module": "búsqueda",
+        "kind": "propiedad",
+        "complexity": 1,
+        "control": false,
+        "runs": 5,
+        "passed": 5,
+        "failed": 0,
+        "flaky": false,
+        "statuses": [
+          "passed",
+          "passed",
+          "passed",
+          "passed",
+          "passed"
+        ],
+        "medianMs": 7,
+        "p95Ms": 8,
+        "meanMs": 7.4
+      },
+      {
+        "title": "[búsqueda/propiedad] ausencia garantizada y grandes magnitudes finitas",
+        "module": "búsqueda",
+        "kind": "propiedad",
+        "complexity": 1,
+        "control": false,
+        "runs": 5,
+        "passed": 5,
+        "failed": 0,
+        "flaky": false,
+        "statuses": [
+          "passed",
+          "passed",
+          "passed",
+          "passed",
+          "passed"
+        ],
+        "medianMs": 4,
+        "p95Ms": 4,
+        "meanMs": 3.8
+      },
+      {
+        "title": "[framework/unitaria] ciclomática de un callback con ramas y lógica",
+        "module": "framework",
+        "kind": "unitaria",
+        "complexity": 4,
+        "control": false,
+        "runs": 5,
+        "passed": 5,
+        "failed": 0,
+        "flaky": false,
+        "statuses": [
+          "passed",
+          "passed",
+          "passed",
+          "passed",
+          "passed"
+        ],
+        "medianMs": 0,
+        "p95Ms": 0.7999999999999998,
+        "meanMs": 0.2
+      },
+      {
+        "title": "[framework/unitaria] espía registra receptor, valores y excepciones",
+        "module": "framework",
+        "kind": "unitaria",
+        "complexity": 1,
+        "control": false,
+        "runs": 5,
+        "passed": 5,
+        "failed": 0,
+        "flaky": false,
+        "statuses": [
+          "passed",
+          "passed",
+          "passed",
+          "passed",
+          "passed"
+        ],
+        "medianMs": 2,
+        "p95Ms": 2,
+        "meanMs": 1.6
+      },
+      {
+        "title": "[framework/tipos] generador de objetos y enumeraciones",
+        "module": "framework",
+        "kind": "tipos",
+        "complexity": 1,
+        "control": false,
+        "runs": 5,
+        "passed": 5,
+        "failed": 0,
+        "flaky": false,
+        "statuses": [
+          "passed",
+          "passed",
+          "passed",
+          "passed",
+          "passed"
+        ],
+        "medianMs": 4,
+        "p95Ms": 4,
+        "meanMs": 3.6
+      },
+      {
+        "title": "[API/integración] GET /api/busqueda: estados, contrato JSON y dependencia asíncrona",
+        "module": "API",
+        "kind": "integración",
+        "complexity": 1,
+        "control": false,
+        "runs": 5,
+        "passed": 5,
+        "failed": 0,
+        "flaky": false,
+        "statuses": [
+          "passed",
+          "passed",
+          "passed",
+          "passed",
+          "passed"
+        ],
+        "medianMs": 40,
+        "p95Ms": 41,
+        "meanMs": 40.4
+      },
+      {
+        "title": "[API/integración] POST /api/cotizar: cliente AA2 consume centavos y días enteros",
+        "module": "API",
+        "kind": "integración",
+        "complexity": 1,
+        "control": false,
+        "runs": 5,
+        "passed": 5,
+        "failed": 0,
+        "flaky": false,
+        "statuses": [
+          "passed",
+          "passed",
+          "passed",
+          "passed",
+          "passed"
+        ],
+        "medianMs": 10,
+        "p95Ms": 10,
+        "meanMs": 9.8
+      },
+      {
+        "title": "[cotizador/tipos] tarifa y plazo coinciden con tablas independientes",
+        "module": "cotizador",
+        "kind": "tipos",
+        "complexity": 1,
+        "control": false,
+        "runs": 5,
+        "passed": 5,
+        "failed": 0,
+        "flaky": false,
+        "statuses": [
+          "passed",
+          "passed",
+          "passed",
+          "passed",
+          "passed"
+        ],
+        "medianMs": 2,
+        "p95Ms": 3,
+        "meanMs": 2.4
+      },
+      {
+        "title": "[cotizador/contrato] rechazo de prototipos, tipos y entradas incompletas",
+        "module": "cotizador",
+        "kind": "contrato",
+        "complexity": 2,
+        "control": false,
+        "runs": 5,
+        "passed": 5,
+        "failed": 0,
+        "flaky": false,
+        "statuses": [
+          "passed",
+          "passed",
+          "passed",
+          "passed",
+          "passed"
+        ],
+        "medianMs": 0,
+        "p95Ms": 1,
+        "meanMs": 0.4
+      },
+      {
+        "title": "[control/control de inestabilidad] API simulada completa antes de 8 ms",
+        "module": "control",
+        "kind": "control de inestabilidad",
+        "complexity": 1,
+        "control": true,
+        "runs": 5,
+        "passed": 3,
+        "failed": 2,
+        "flaky": true,
+        "statuses": [
+          "passed",
+          "failed",
+          "passed",
+          "failed",
+          "passed"
+        ],
+        "medianMs": 1,
+        "p95Ms": 1.7999999999999998,
+        "meanMs": 1
+      }
+    ],
+    "curve": {
+      "points": [
+        {
+          "label": "Punto medio",
+          "size": 1,
+          "covered": 1,
+          "branches": 4,
+          "pct": 25,
+          "detected": [
+            "M02"
+          ]
+        },
+        {
+          "label": "+ Extremo izquierdo",
+          "size": 2,
+          "covered": 3,
+          "branches": 4,
+          "pct": 75,
+          "detected": [
+            "M02",
+            "M03",
+            "M07"
+          ]
+        },
+        {
+          "label": "+ Extremo derecho",
+          "size": 3,
+          "covered": 4,
+          "branches": 4,
+          "pct": 100,
+          "detected": [
+            "M01",
+            "M02",
+            "M03",
+            "M07",
+            "M08",
+            "M09"
+          ]
+        },
+        {
+          "label": "+ Ausencia interior",
+          "size": 4,
+          "covered": 4,
+          "branches": 4,
+          "pct": 100,
+          "detected": [
+            "M01",
+            "M02",
+            "M03",
+            "M04",
+            "M07",
+            "M08",
+            "M09"
+          ]
+        },
+        {
+          "label": "+ Vacío y negativos",
+          "size": 6,
+          "covered": 4,
+          "branches": 4,
+          "pct": 100,
+          "detected": [
+            "M01",
+            "M02",
+            "M03",
+            "M04",
+            "M05",
+            "M06",
+            "M07",
+            "M08",
+            "M09"
+          ]
+        }
+      ],
+      "totalDefects": 9,
+      "pearson": 0.8885403968919371
+    },
+    "coverage": {
+      "total": {
+        "lines": {
+          "total": 39,
+          "covered": 39,
+          "skipped": 0,
+          "pct": 100
+        },
+        "statements": {
+          "total": 46,
+          "covered": 46,
+          "skipped": 0,
+          "pct": 100
+        },
+        "functions": {
+          "total": 6,
+          "covered": 6,
+          "skipped": 0,
+          "pct": 100
+        },
+        "branches": {
+          "total": 28,
+          "covered": 28,
+          "skipped": 0,
+          "pct": 100
+        },
+        "branchesTrue": {
+          "total": 0,
+          "covered": 0,
+          "skipped": 0,
+          "pct": 100
+        }
+      },
+      "src/catalog.cjs": {
+        "lines": {
+          "total": 11,
+          "covered": 11,
+          "skipped": 0,
+          "pct": 100
+        },
+        "functions": {
+          "total": 4,
+          "covered": 4,
+          "skipped": 0,
+          "pct": 100
+        },
+        "statements": {
+          "total": 15,
+          "covered": 15,
+          "skipped": 0,
+          "pct": 100
+        },
+        "branches": {
+          "total": 9,
+          "covered": 9,
+          "skipped": 0,
+          "pct": 100
+        }
+      },
+      "src/legacy/busquedaBinaria.js": {
+        "lines": {
+          "total": 10,
+          "covered": 10,
+          "skipped": 0,
+          "pct": 100
+        },
+        "functions": {
+          "total": 1,
+          "covered": 1,
+          "skipped": 0,
+          "pct": 100
+        },
+        "statements": {
+          "total": 11,
+          "covered": 11,
+          "skipped": 0,
+          "pct": 100
+        },
+        "branches": {
+          "total": 4,
+          "covered": 4,
+          "skipped": 0,
+          "pct": 100
+        }
+      },
+      "src/legacy/cotizador.cjs": {
+        "lines": {
+          "total": 18,
+          "covered": 18,
+          "skipped": 0,
+          "pct": 100
+        },
+        "functions": {
+          "total": 1,
+          "covered": 1,
+          "skipped": 0,
+          "pct": 100
+        },
+        "statements": {
+          "total": 20,
+          "covered": 20,
+          "skipped": 0,
+          "pct": 100
+        },
+        "branches": {
+          "total": 15,
+          "covered": 15,
+          "skipped": 0,
+          "pct": 100
+        }
+      }
+    },
+    "mutation": {
+      "total": 21,
+      "byStatus": {
+        "Killed": 19,
+        "Survived": 1,
+        "Timeout": 1
+      },
+      "score": 95.23809523809524,
+      "survivors": [
+        {
+          "line": 14,
+          "mutator": "EqualityOperator",
+          "replacement": "numeros[medio] <= objetivo"
+        }
+      ]
+    }
+  },
+  "combinations": {
+    "weights": [
+      -3.0331961136115253,
+      0.9864760492505811,
+      0.24219248790873724,
+      -0.042619883049900824,
+      0.3616387264250777,
+      1.6181159268197398,
+      0.6292415310587883,
+      0.44662724482216776,
+      0.46440783312539363,
+      0.3401800017183144
+    ],
+    "training": 1170,
+    "holdout": 450,
+    "brier": 0.08420090694898363,
+    "brierBase": 0.08683950617283931,
+    "budget": 113,
+    "failedHoldout": 37,
+    "learnedFound": 23,
+    "staticFound": 24,
+    "summary": {
+      "cases": 27,
+      "pairs": 156,
+      "totalPairs": 156,
+      "triples": 239,
+      "totalTriples": 590,
+      "exhaustive": 750
+    },
+    "pict": {
+      "cases": 30,
+      "pairs": 156,
+      "totalPairs": 156,
+      "triples": 259,
+      "totalTriples": 590,
+      "exhaustive": 750
+    },
+    "acts": {
+      "cases": 25,
+      "pairs": 156,
+      "totalPairs": 156,
+      "triples": 230,
+      "totalTriples": 590,
+      "exhaustive": 750
+    },
+    "results": [
+      {
+        "input": {
+          "Zona": "Insular",
+          "Peso": "P5",
+          "Servicio": "Expreso",
+          "Embalaje": "Fragil",
+          "Seguro": "Si"
+        },
+        "id": "Insular/P5/Expreso/Fragil/Si",
+        "impact": 5,
+        "probability": 0.8247195275645033,
+        "risk": 0.9298878110258013,
+        "expected": {
+          "totalCentavos": 2900,
+          "diasHabiles": 4
+        },
+        "actual": {
+          "totalCentavos": 2900,
+          "diasHabiles": 4
+        },
+        "passed": true
+      },
+      {
+        "input": {
+          "Zona": "Quito",
+          "Peso": "P4",
+          "Servicio": "Expreso",
+          "Embalaje": "Fragil",
+          "Seguro": "Si"
+        },
+        "id": "Quito/P4/Expreso/Fragil/Si",
+        "impact": 4,
+        "probability": 0.39957371522310253,
+        "risk": 0.6398294860892411,
+        "expected": {
+          "totalCentavos": 1750,
+          "diasHabiles": 2
+        },
+        "actual": {
+          "totalCentavos": 1750,
+          "diasHabiles": 2
+        },
+        "passed": true
+      },
+      {
+        "input": {
+          "Zona": "Insular",
+          "Peso": "P4",
+          "Servicio": "Economico",
+          "Embalaje": "Caja",
+          "Seguro": "Si"
+        },
+        "id": "Insular/P4/Economico/Caja/Si",
+        "impact": 3,
+        "probability": 0.4535315718485783,
+        "risk": 0.5414126287394313,
+        "expected": {
+          "totalCentavos": 1620,
+          "diasHabiles": 7
+        },
+        "actual": {
+          "totalCentavos": 1620,
+          "diasHabiles": 7
+        },
+        "passed": true
+      },
+      {
+        "input": {
+          "Zona": "Quito",
+          "Peso": "P4",
+          "Servicio": "Estandar",
+          "Embalaje": "Fragil",
+          "Seguro": "Si"
+        },
+        "id": "Quito/P4/Estandar/Fragil/Si",
+        "impact": 3,
+        "probability": 0.40984123821392326,
+        "risk": 0.5239364952855693,
+        "expected": {
+          "totalCentavos": 1450,
+          "diasHabiles": 4
+        },
+        "actual": {
+          "totalCentavos": 1450,
+          "diasHabiles": 4
+        },
+        "passed": true
+      },
+      {
+        "input": {
+          "Zona": "Sierra",
+          "Peso": "P4",
+          "Servicio": "Programado",
+          "Embalaje": "Fragil",
+          "Seguro": "Si"
+        },
+        "id": "Sierra/P4/Programado/Fragil/Si",
+        "impact": 3,
+        "probability": 0.40984123821392326,
+        "risk": 0.5239364952855693,
+        "expected": {
+          "totalCentavos": 1680,
+          "diasHabiles": 6
+        },
+        "actual": {
+          "totalCentavos": 1680,
+          "diasHabiles": 6
+        },
+        "passed": true
+      },
+      {
+        "input": {
+          "Zona": "Insular",
+          "Peso": "P2",
+          "Servicio": "Programado",
+          "Embalaje": "Caja",
+          "Seguro": "Si"
+        },
+        "id": "Insular/P2/Programado/Caja/Si",
+        "impact": 3,
+        "probability": 0.39445969984719914,
+        "risk": 0.5177838799388796,
+        "expected": {
+          "totalCentavos": 1450,
+          "diasHabiles": 8
+        },
+        "actual": {
+          "totalCentavos": 1450,
+          "diasHabiles": 8
+        },
+        "passed": true
+      },
+      {
+        "input": {
+          "Zona": "Amazonia",
+          "Peso": "P1",
+          "Servicio": "Expreso",
+          "Embalaje": "Fragil",
+          "Seguro": "Si"
+        },
+        "id": "Amazonia/P1/Expreso/Fragil/Si",
+        "impact": 3,
+        "probability": 0.2504786072003101,
+        "risk": 0.46019144288012404,
+        "expected": {
+          "totalCentavos": 1450,
+          "diasHabiles": 2
+        },
+        "actual": {
+          "totalCentavos": 1450,
+          "diasHabiles": 2
+        },
+        "passed": true
+      },
+      {
+        "input": {
+          "Zona": "Costa",
+          "Peso": "P3",
+          "Servicio": "Expreso",
+          "Embalaje": "Propio",
+          "Seguro": "Si"
+        },
+        "id": "Costa/P3/Expreso/Propio/Si",
+        "impact": 3,
+        "probability": 0.1888193456031898,
+        "risk": 0.4355277382412759,
+        "expected": {
+          "totalCentavos": 1300,
+          "diasHabiles": 2
+        },
+        "actual": {
+          "totalCentavos": 1300,
+          "diasHabiles": 2
+        },
+        "passed": true
+      },
+      {
+        "input": {
+          "Zona": "Amazonia",
+          "Peso": "P3",
+          "Servicio": "Programado",
+          "Embalaje": "Fragil",
+          "Seguro": "Si"
+        },
+        "id": "Amazonia/P3/Programado/Fragil/Si",
+        "impact": 2,
+        "probability": 0.35685661579646366,
+        "risk": 0.38274264631858546,
+        "expected": {
+          "totalCentavos": 1480,
+          "diasHabiles": 6
+        },
+        "actual": {
+          "totalCentavos": 1480,
+          "diasHabiles": 6
+        },
+        "passed": true
+      },
+      {
+        "input": {
+          "Zona": "Amazonia",
+          "Peso": "P4",
+          "Servicio": "Programado",
+          "Embalaje": "Propio",
+          "Seguro": "Si"
+        },
+        "id": "Amazonia/P4/Programado/Propio/Si",
+        "impact": 2,
+        "probability": 0.3299348212551432,
+        "risk": 0.37197392850205724,
+        "expected": {
+          "totalCentavos": 1430,
+          "diasHabiles": 6
+        },
+        "actual": {
+          "totalCentavos": 1430,
+          "diasHabiles": 6
+        },
+        "passed": true
+      },
+      {
+        "input": {
+          "Zona": "Amazonia",
+          "Peso": "P2",
+          "Servicio": "Estandar",
+          "Embalaje": "Fragil",
+          "Seguro": "Si"
+        },
+        "id": "Amazonia/P2/Estandar/Fragil/Si",
+        "impact": 2,
+        "probability": 0.2585647937600332,
+        "risk": 0.3434259175040133,
+        "expected": {
+          "totalCentavos": 1250,
+          "diasHabiles": 4
+        },
+        "actual": {
+          "totalCentavos": 1250,
+          "diasHabiles": 4
+        },
+        "passed": true
+      },
+      {
+        "input": {
+          "Zona": "Costa",
+          "Peso": "P1",
+          "Servicio": "Programado",
+          "Embalaje": "Fragil",
+          "Seguro": "Si"
+        },
+        "id": "Costa/P1/Programado/Fragil/Si",
+        "impact": 2,
+        "probability": 0.2585647937600332,
+        "risk": 0.3434259175040133,
+        "expected": {
+          "totalCentavos": 1080,
+          "diasHabiles": 6
+        },
+        "actual": {
+          "totalCentavos": 1080,
+          "diasHabiles": 6
+        },
+        "passed": true
+      },
+      {
+        "input": {
+          "Zona": "Costa",
+          "Peso": "P2",
+          "Servicio": "Economico",
+          "Embalaje": "Fragil",
+          "Seguro": "Si"
+        },
+        "id": "Costa/P2/Economico/Fragil/Si",
+        "impact": 2,
+        "probability": 0.2585647937600332,
+        "risk": 0.3434259175040133,
+        "expected": {
+          "totalCentavos": 1000,
+          "diasHabiles": 5
+        },
+        "actual": {
+          "totalCentavos": 1000,
+          "diasHabiles": 5
+        },
+        "passed": true
+      },
+      {
+        "input": {
+          "Zona": "Quito",
+          "Peso": "P3",
+          "Servicio": "Economico",
+          "Embalaje": "Fragil",
+          "Seguro": "Si"
+        },
+        "id": "Quito/P3/Economico/Fragil/Si",
+        "impact": 2,
+        "probability": 0.2585647937600332,
+        "risk": 0.3434259175040133,
+        "expected": {
+          "totalCentavos": 950,
+          "diasHabiles": 5
+        },
+        "actual": {
+          "totalCentavos": 950,
+          "diasHabiles": 5
+        },
+        "passed": true
+      },
+      {
+        "input": {
+          "Zona": "Sierra",
+          "Peso": "P1",
+          "Servicio": "Prioritario",
+          "Embalaje": "Fragil",
+          "Seguro": "Si"
+        },
+        "id": "Sierra/P1/Prioritario/Fragil/Si",
+        "impact": 2,
+        "probability": 0.2585647937600332,
+        "risk": 0.3434259175040133,
+        "expected": {
+          "totalCentavos": 1100,
+          "diasHabiles": 3
+        },
+        "actual": {
+          "totalCentavos": 1100,
+          "diasHabiles": 3
+        },
+        "passed": true
+      },
+      {
+        "input": {
+          "Zona": "Sierra",
+          "Peso": "P3",
+          "Servicio": "Estandar",
+          "Embalaje": "Fragil",
+          "Seguro": "Si"
+        },
+        "id": "Sierra/P3/Estandar/Fragil/Si",
+        "impact": 2,
+        "probability": 0.2585647937600332,
+        "risk": 0.3434259175040133,
+        "expected": {
+          "totalCentavos": 1200,
+          "diasHabiles": 4
+        },
+        "actual": {
+          "totalCentavos": 1200,
+          "diasHabiles": 4
+        },
+        "passed": true
+      },
+      {
+        "input": {
+          "Zona": "Amazonia",
+          "Peso": "P5",
+          "Servicio": "Prioritario",
+          "Embalaje": "Caja",
+          "Seguro": "Si"
+        },
+        "id": "Amazonia/P5/Prioritario/Caja/Si",
+        "impact": 2,
+        "probability": 0.23633341581956843,
+        "risk": 0.3345333663278274,
+        "expected": {
+          "totalCentavos": 1870,
+          "diasHabiles": 3
+        },
+        "actual": {
+          "totalCentavos": 1870,
+          "diasHabiles": 3
+        },
+        "passed": true
+      },
+      {
+        "input": {
+          "Zona": "Costa",
+          "Peso": "P5",
+          "Servicio": "Estandar",
+          "Embalaje": "Caja",
+          "Seguro": "Si"
+        },
+        "id": "Costa/P5/Estandar/Caja/Si",
+        "impact": 2,
+        "probability": 0.23633341581956843,
+        "risk": 0.3345333663278274,
+        "expected": {
+          "totalCentavos": 1570,
+          "diasHabiles": 4
+        },
+        "actual": {
+          "totalCentavos": 1570,
+          "diasHabiles": 4
+        },
+        "passed": true
+      },
+      {
+        "input": {
+          "Zona": "Sierra",
+          "Peso": "P5",
+          "Servicio": "Economico",
+          "Embalaje": "Propio",
+          "Seguro": "Si"
+        },
+        "id": "Sierra/P5/Economico/Propio/Si",
+        "impact": 2,
+        "probability": 0.23633341581956843,
+        "risk": 0.3345333663278274,
+        "expected": {
+          "totalCentavos": 1300,
+          "diasHabiles": 5
+        },
+        "actual": {
+          "totalCentavos": 1300,
+          "diasHabiles": 5
+        },
+        "passed": true
+      },
+      {
+        "input": {
+          "Zona": "Quito",
+          "Peso": "P1",
+          "Servicio": "Economico",
+          "Embalaje": "Caja",
+          "Seguro": "Si"
+        },
+        "id": "Quito/P1/Economico/Caja/Si",
+        "impact": 2,
+        "probability": 0.1954340138826429,
+        "risk": 0.3181736055530572,
+        "expected": {
+          "totalCentavos": 570,
+          "diasHabiles": 5
+        },
+        "actual": {
+          "totalCentavos": 570,
+          "diasHabiles": 5
+        },
+        "passed": true
+      },
+      {
+        "input": {
+          "Zona": "Quito",
+          "Peso": "P2",
+          "Servicio": "Prioritario",
+          "Embalaje": "Propio",
+          "Seguro": "Si"
+        },
+        "id": "Quito/P2/Prioritario/Propio/Si",
+        "impact": 2,
+        "probability": 0.1954340138826429,
+        "risk": 0.3181736055530572,
+        "expected": {
+          "totalCentavos": 800,
+          "diasHabiles": 3
+        },
+        "actual": {
+          "totalCentavos": 800,
+          "diasHabiles": 3
+        },
+        "passed": true
+      },
+      {
+        "input": {
+          "Zona": "Costa",
+          "Peso": "P4",
+          "Servicio": "Prioritario",
+          "Embalaje": "Fragil",
+          "Seguro": "No"
+        },
+        "id": "Costa/P4/Prioritario/Fragil/No",
+        "impact": 2,
+        "probability": 0.12102730475982341,
+        "risk": 0.28841092190392936,
+        "expected": {
+          "totalCentavos": 1650,
+          "diasHabiles": 3
+        },
+        "actual": {
+          "totalCentavos": 1650,
+          "diasHabiles": 3
+        },
+        "passed": true
+      },
+      {
+        "input": {
+          "Zona": "Quito",
+          "Peso": "P5",
+          "Servicio": "Programado",
+          "Embalaje": "Fragil",
+          "Seguro": "No"
+        },
+        "id": "Quito/P5/Programado/Fragil/No",
+        "impact": 2,
+        "probability": 0.12102730475982341,
+        "risk": 0.28841092190392936,
+        "expected": {
+          "totalCentavos": 1630,
+          "diasHabiles": 6
+        },
+        "actual": {
+          "totalCentavos": 1630,
+          "diasHabiles": 6
+        },
+        "passed": true
+      },
+      {
+        "input": {
+          "Zona": "Insular",
+          "Peso": "P1",
+          "Servicio": "Estandar",
+          "Embalaje": "Propio",
+          "Seguro": "No"
+        },
+        "id": "Insular/P1/Estandar/Propio/No",
+        "impact": 2,
+        "probability": 0.11438422029725122,
+        "risk": 0.28575368811890045,
+        "expected": {
+          "totalCentavos": 1000,
+          "diasHabiles": 6
+        },
+        "actual": {
+          "totalCentavos": 1000,
+          "diasHabiles": 6
+        },
+        "passed": true
+      },
+      {
+        "input": {
+          "Zona": "Insular",
+          "Peso": "P3",
+          "Servicio": "Prioritario",
+          "Embalaje": "Caja",
+          "Seguro": "No"
+        },
+        "id": "Insular/P3/Prioritario/Caja/No",
+        "impact": 2,
+        "probability": 0.11438422029725122,
+        "risk": 0.28575368811890045,
+        "expected": {
+          "totalCentavos": 1520,
+          "diasHabiles": 5
+        },
+        "actual": {
+          "totalCentavos": 1520,
+          "diasHabiles": 5
+        },
+        "passed": true
+      },
+      {
+        "input": {
+          "Zona": "Sierra",
+          "Peso": "P2",
+          "Servicio": "Expreso",
+          "Embalaje": "Caja",
+          "Seguro": "No"
+        },
+        "id": "Sierra/P2/Expreso/Caja/No",
+        "impact": 2,
+        "probability": 0.04411591741780635,
+        "risk": 0.2576463669671225,
+        "expected": {
+          "totalCentavos": 1070,
+          "diasHabiles": 2
+        },
+        "actual": {
+          "totalCentavos": 1070,
+          "diasHabiles": 2
+        },
+        "passed": true
+      },
+      {
+        "input": {
+          "Zona": "Amazonia",
+          "Peso": "P2",
+          "Servicio": "Economico",
+          "Embalaje": "Fragil",
+          "Seguro": "No"
+        },
+        "id": "Amazonia/P2/Economico/Fragil/No",
+        "impact": 1,
+        "probability": 0.06467269814365066,
+        "risk": 0.14586907925746026,
+        "expected": {
+          "totalCentavos": 1000,
+          "diasHabiles": 5
+        },
+        "actual": {
+          "totalCentavos": 1000,
+          "diasHabiles": 5
+        },
+        "passed": true
+      }
+    ],
+    "actsFresh": true
+  },
+  "study": {
+    "browserVersion": "158.0.8127.108",
+    "observations": [
+      {
+        "block": "E01",
+        "input": {
+          "Zona": "Insular",
+          "Peso": "P5",
+          "Servicio": "Expreso",
+          "Embalaje": "Fragil",
+          "Seguro": "Si"
+        },
+        "tool": "jasmine",
+        "developmentMs": 2.544399999998859,
+        "maintenanceMs": 2.4367999999994936,
+        "changedLines": 2,
+        "detected": [
+          "D01",
+          "D02",
+          "D03",
+          "D04",
+          "D06"
+        ]
+      },
+      {
+        "block": "E01",
+        "input": {
+          "Zona": "Insular",
+          "Peso": "P5",
+          "Servicio": "Expreso",
+          "Embalaje": "Fragil",
+          "Seguro": "Si"
+        },
+        "tool": "codeless",
+        "developmentMs": 42.95509999999922,
+        "maintenanceMs": 43.91480000000047,
+        "changedLines": 2,
+        "detected": [
+          "D01",
+          "D02",
+          "D03",
+          "D04",
+          "D06",
+          "D07",
+          "D08"
+        ]
+      },
+      {
+        "block": "E01",
+        "input": {
+          "Zona": "Insular",
+          "Peso": "P5",
+          "Servicio": "Expreso",
+          "Embalaje": "Fragil",
+          "Seguro": "Si"
+        },
+        "tool": "selenium",
+        "developmentMs": 46.427999999999884,
+        "maintenanceMs": 57.33649999999943,
+        "changedLines": 1,
+        "detected": [
+          "D01",
+          "D02",
+          "D03",
+          "D04",
+          "D06",
+          "D07",
+          "D08"
+        ]
+      },
+      {
+        "block": "E02",
+        "input": {
+          "Zona": "Insular",
+          "Peso": "P1",
+          "Servicio": "Economico",
+          "Embalaje": "Propio",
+          "Seguro": "No"
+        },
+        "tool": "selenium",
+        "developmentMs": 45.1218000000008,
+        "maintenanceMs": 43.80659999999989,
+        "changedLines": 1,
+        "detected": [
+          "D04"
+        ]
+      },
+      {
+        "block": "E02",
+        "input": {
+          "Zona": "Insular",
+          "Peso": "P1",
+          "Servicio": "Economico",
+          "Embalaje": "Propio",
+          "Seguro": "No"
+        },
+        "tool": "jasmine",
+        "developmentMs": 1.7574000000022352,
+        "maintenanceMs": 1.435300000001007,
+        "changedLines": 2,
+        "detected": [
+          "D04"
+        ]
+      },
+      {
+        "block": "E02",
+        "input": {
+          "Zona": "Insular",
+          "Peso": "P1",
+          "Servicio": "Economico",
+          "Embalaje": "Propio",
+          "Seguro": "No"
+        },
+        "tool": "codeless",
+        "developmentMs": 44.53150000000096,
+        "maintenanceMs": 44.38160000000062,
+        "changedLines": 2,
+        "detected": [
+          "D04"
+        ]
+      },
+      {
+        "block": "E03",
+        "input": {
+          "Zona": "Quito",
+          "Peso": "P4",
+          "Servicio": "Estandar",
+          "Embalaje": "Fragil",
+          "Seguro": "No"
+        },
+        "tool": "codeless",
+        "developmentMs": 44.63000000000102,
+        "maintenanceMs": 65.26339999999982,
+        "changedLines": 2,
+        "detected": [
+          "D02",
+          "D07"
+        ]
+      },
+      {
+        "block": "E03",
+        "input": {
+          "Zona": "Quito",
+          "Peso": "P4",
+          "Servicio": "Estandar",
+          "Embalaje": "Fragil",
+          "Seguro": "No"
+        },
+        "tool": "jasmine",
+        "developmentMs": 1.4579999999987194,
+        "maintenanceMs": 1.198499999998603,
+        "changedLines": 2,
+        "detected": [
+          "D02"
+        ]
+      },
+      {
+        "block": "E03",
+        "input": {
+          "Zona": "Quito",
+          "Peso": "P4",
+          "Servicio": "Estandar",
+          "Embalaje": "Fragil",
+          "Seguro": "No"
+        },
+        "tool": "selenium",
+        "developmentMs": 150.8039000000026,
+        "maintenanceMs": 62.45539999999892,
+        "changedLines": 1,
+        "detected": [
+          "D02",
+          "D07"
+        ]
+      },
+      {
+        "block": "E04",
+        "input": {
+          "Zona": "Amazonia",
+          "Peso": "P3",
+          "Servicio": "Programado",
+          "Embalaje": "Caja",
+          "Seguro": "Si"
+        },
+        "tool": "jasmine",
+        "developmentMs": 1.3492000000005646,
+        "maintenanceMs": 1.089300000003277,
+        "changedLines": 2,
+        "detected": [
+          "D03",
+          "D05"
+        ]
+      },
+      {
+        "block": "E04",
+        "input": {
+          "Zona": "Amazonia",
+          "Peso": "P3",
+          "Servicio": "Programado",
+          "Embalaje": "Caja",
+          "Seguro": "Si"
+        },
+        "tool": "selenium",
+        "developmentMs": 71.89140000000043,
+        "maintenanceMs": 68.45270000000164,
+        "changedLines": 1,
+        "detected": [
+          "D03",
+          "D05"
+        ]
+      },
+      {
+        "block": "E04",
+        "input": {
+          "Zona": "Amazonia",
+          "Peso": "P3",
+          "Servicio": "Programado",
+          "Embalaje": "Caja",
+          "Seguro": "Si"
+        },
+        "tool": "codeless",
+        "developmentMs": 43.38869999999952,
+        "maintenanceMs": 48.673500000000786,
+        "changedLines": 2,
+        "detected": [
+          "D03",
+          "D05"
+        ]
+      },
+      {
+        "block": "E05",
+        "input": {
+          "Zona": "Sierra",
+          "Peso": "P5",
+          "Servicio": "Programado",
+          "Embalaje": "Fragil",
+          "Seguro": "Si"
+        },
+        "tool": "selenium",
+        "developmentMs": 45.47780000000057,
+        "maintenanceMs": 43.40480000000025,
+        "changedLines": 1,
+        "detected": [
+          "D02",
+          "D03",
+          "D07"
+        ]
+      },
+      {
+        "block": "E05",
+        "input": {
+          "Zona": "Sierra",
+          "Peso": "P5",
+          "Servicio": "Programado",
+          "Embalaje": "Fragil",
+          "Seguro": "Si"
+        },
+        "tool": "jasmine",
+        "developmentMs": 1.4030999999995402,
+        "maintenanceMs": 1.1556999999993423,
+        "changedLines": 2,
+        "detected": [
+          "D02",
+          "D03"
+        ]
+      },
+      {
+        "block": "E05",
+        "input": {
+          "Zona": "Sierra",
+          "Peso": "P5",
+          "Servicio": "Programado",
+          "Embalaje": "Fragil",
+          "Seguro": "Si"
+        },
+        "tool": "codeless",
+        "developmentMs": 43.96320000000196,
+        "maintenanceMs": 41.60280000000057,
+        "changedLines": 2,
+        "detected": [
+          "D02",
+          "D03",
+          "D07"
+        ]
+      },
+      {
+        "block": "E06",
+        "input": {
+          "Zona": "Costa",
+          "Peso": "P2",
+          "Servicio": "Expreso",
+          "Embalaje": "Caja",
+          "Seguro": "No"
+        },
+        "tool": "jasmine",
+        "developmentMs": 1.7691999999988184,
+        "maintenanceMs": 1.3800999999984924,
+        "changedLines": 2,
+        "detected": []
+      },
+      {
+        "block": "E06",
+        "input": {
+          "Zona": "Costa",
+          "Peso": "P2",
+          "Servicio": "Expreso",
+          "Embalaje": "Caja",
+          "Seguro": "No"
+        },
+        "tool": "codeless",
+        "developmentMs": 50.771600000000035,
+        "maintenanceMs": 46.200700000001234,
+        "changedLines": 2,
+        "detected": [
+          "D08"
+        ]
+      },
+      {
+        "block": "E06",
+        "input": {
+          "Zona": "Costa",
+          "Peso": "P2",
+          "Servicio": "Expreso",
+          "Embalaje": "Caja",
+          "Seguro": "No"
+        },
+        "tool": "selenium",
+        "developmentMs": 43.29999999999927,
+        "maintenanceMs": 43.33569999999963,
+        "changedLines": 1,
+        "detected": [
+          "D08"
+        ]
+      },
+      {
+        "block": "E07",
+        "input": {
+          "Zona": "Insular",
+          "Peso": "P4",
+          "Servicio": "Expreso",
+          "Embalaje": "Propio",
+          "Seguro": "No"
+        },
+        "tool": "selenium",
+        "developmentMs": 56.79030000000057,
+        "maintenanceMs": 72.13969999999972,
+        "changedLines": 1,
+        "detected": [
+          "D01",
+          "D04",
+          "D08"
+        ]
+      },
+      {
+        "block": "E07",
+        "input": {
+          "Zona": "Insular",
+          "Peso": "P4",
+          "Servicio": "Expreso",
+          "Embalaje": "Propio",
+          "Seguro": "No"
+        },
+        "tool": "jasmine",
+        "developmentMs": 1.7691000000013446,
+        "maintenanceMs": 1.5791000000026543,
+        "changedLines": 2,
+        "detected": [
+          "D01",
+          "D04"
+        ]
+      },
+      {
+        "block": "E07",
+        "input": {
+          "Zona": "Insular",
+          "Peso": "P4",
+          "Servicio": "Expreso",
+          "Embalaje": "Propio",
+          "Seguro": "No"
+        },
+        "tool": "codeless",
+        "developmentMs": 45.82340000000113,
+        "maintenanceMs": 42.54709999999977,
+        "changedLines": 2,
+        "detected": [
+          "D01",
+          "D04",
+          "D08"
+        ]
+      },
+      {
+        "block": "E08",
+        "input": {
+          "Zona": "Amazonia",
+          "Peso": "P2",
+          "Servicio": "Programado",
+          "Embalaje": "Fragil",
+          "Seguro": "No"
+        },
+        "tool": "jasmine",
+        "developmentMs": 1.3269000000000233,
+        "maintenanceMs": 1.1278999999994994,
+        "changedLines": 2,
+        "detected": [
+          "D05"
+        ]
+      },
+      {
+        "block": "E08",
+        "input": {
+          "Zona": "Amazonia",
+          "Peso": "P2",
+          "Servicio": "Programado",
+          "Embalaje": "Fragil",
+          "Seguro": "No"
+        },
+        "tool": "selenium",
+        "developmentMs": 51.056000000000495,
+        "maintenanceMs": 44.699399999997695,
+        "changedLines": 1,
+        "detected": [
+          "D05",
+          "D07"
+        ]
+      },
+      {
+        "block": "E08",
+        "input": {
+          "Zona": "Amazonia",
+          "Peso": "P2",
+          "Servicio": "Programado",
+          "Embalaje": "Fragil",
+          "Seguro": "No"
+        },
+        "tool": "codeless",
+        "developmentMs": 96.26400000000285,
+        "maintenanceMs": 44.40720000000147,
+        "changedLines": 2,
+        "detected": [
+          "D05",
+          "D07"
+        ]
+      },
+      {
+        "block": "E09",
+        "input": {
+          "Zona": "Quito",
+          "Peso": "P1",
+          "Servicio": "Prioritario",
+          "Embalaje": "Caja",
+          "Seguro": "Si"
+        },
+        "tool": "codeless",
+        "developmentMs": 44.55329999999958,
+        "maintenanceMs": 44.91410000000178,
+        "changedLines": 2,
+        "detected": [
+          "D03"
+        ]
+      },
+      {
+        "block": "E09",
+        "input": {
+          "Zona": "Quito",
+          "Peso": "P1",
+          "Servicio": "Prioritario",
+          "Embalaje": "Caja",
+          "Seguro": "Si"
+        },
+        "tool": "selenium",
+        "developmentMs": 49.382699999998295,
+        "maintenanceMs": 46.130199999999604,
+        "changedLines": 1,
+        "detected": [
+          "D03"
+        ]
+      },
+      {
+        "block": "E09",
+        "input": {
+          "Zona": "Quito",
+          "Peso": "P1",
+          "Servicio": "Prioritario",
+          "Embalaje": "Caja",
+          "Seguro": "Si"
+        },
+        "tool": "jasmine",
+        "developmentMs": 1.3035000000018044,
+        "maintenanceMs": 1.0784000000021479,
+        "changedLines": 2,
+        "detected": [
+          "D03"
+        ]
+      },
+      {
+        "block": "E10",
+        "input": {
+          "Zona": "Costa",
+          "Peso": "P5",
+          "Servicio": "Expreso",
+          "Embalaje": "Fragil",
+          "Seguro": "Si"
+        },
+        "tool": "jasmine",
+        "developmentMs": 1.1317999999992026,
+        "maintenanceMs": 1.036999999996624,
+        "changedLines": 2,
+        "detected": [
+          "D02",
+          "D03"
+        ]
+      },
+      {
+        "block": "E10",
+        "input": {
+          "Zona": "Costa",
+          "Peso": "P5",
+          "Servicio": "Expreso",
+          "Embalaje": "Fragil",
+          "Seguro": "Si"
+        },
+        "tool": "codeless",
+        "developmentMs": 60.10529999999926,
+        "maintenanceMs": 54.14559999999983,
+        "changedLines": 2,
+        "detected": [
+          "D02",
+          "D03",
+          "D07",
+          "D08"
+        ]
+      },
+      {
+        "block": "E10",
+        "input": {
+          "Zona": "Costa",
+          "Peso": "P5",
+          "Servicio": "Expreso",
+          "Embalaje": "Fragil",
+          "Seguro": "Si"
+        },
+        "tool": "selenium",
+        "developmentMs": 49.566899999997986,
+        "maintenanceMs": 45.388200000001234,
+        "changedLines": 1,
+        "detected": [
+          "D02",
+          "D03",
+          "D07",
+          "D08"
+        ]
+      },
+      {
+        "block": "E11",
+        "input": {
+          "Zona": "Sierra",
+          "Peso": "P3",
+          "Servicio": "Economico",
+          "Embalaje": "Propio",
+          "Seguro": "No"
+        },
+        "tool": "codeless",
+        "developmentMs": 45.640800000001036,
+        "maintenanceMs": 44.875,
+        "changedLines": 2,
+        "detected": []
+      },
+      {
+        "block": "E11",
+        "input": {
+          "Zona": "Sierra",
+          "Peso": "P3",
+          "Servicio": "Economico",
+          "Embalaje": "Propio",
+          "Seguro": "No"
+        },
+        "tool": "jasmine",
+        "developmentMs": 1.3698000000003958,
+        "maintenanceMs": 1.5774000000019441,
+        "changedLines": 2,
+        "detected": []
+      },
+      {
+        "block": "E11",
+        "input": {
+          "Zona": "Sierra",
+          "Peso": "P3",
+          "Servicio": "Economico",
+          "Embalaje": "Propio",
+          "Seguro": "No"
+        },
+        "tool": "selenium",
+        "developmentMs": 47.72350000000006,
+        "maintenanceMs": 248.563900000001,
+        "changedLines": 1,
+        "detected": []
+      },
+      {
+        "block": "E12",
+        "input": {
+          "Zona": "Insular",
+          "Peso": "P2",
+          "Servicio": "Programado",
+          "Embalaje": "Caja",
+          "Seguro": "Si"
+        },
+        "tool": "selenium",
+        "developmentMs": 66.62130000000252,
+        "maintenanceMs": 268.936099999999,
+        "changedLines": 1,
+        "detected": [
+          "D03",
+          "D04"
+        ]
+      },
+      {
+        "block": "E12",
+        "input": {
+          "Zona": "Insular",
+          "Peso": "P2",
+          "Servicio": "Programado",
+          "Embalaje": "Caja",
+          "Seguro": "Si"
+        },
+        "tool": "jasmine",
+        "developmentMs": 1.6751000000003842,
+        "maintenanceMs": 1.1095000000022992,
+        "changedLines": 2,
+        "detected": [
+          "D03",
+          "D04"
+        ]
+      },
+      {
+        "block": "E12",
+        "input": {
+          "Zona": "Insular",
+          "Peso": "P2",
+          "Servicio": "Programado",
+          "Embalaje": "Caja",
+          "Seguro": "Si"
+        },
+        "tool": "codeless",
+        "developmentMs": 45.22699999999895,
+        "maintenanceMs": 44.307199999999284,
+        "changedLines": 2,
+        "detected": [
+          "D03",
+          "D04"
+        ]
+      }
+    ],
+    "summaries": [
+      {
+        "id": "codeless",
+        "label": "Codeless local",
+        "channel": "Navegador",
+        "development": {
+          "mean": 50.65449166666713,
+          "variance": 228.66807007539785,
+          "median": 44.928499999999985,
+          "p95": 76.37671500000084
+        },
+        "maintenance": {
+          "mean": 47.10275000000047,
+          "variance": 43.281556568179,
+          "median": 44.64110000000073,
+          "p95": 59.14860999999982
+        },
+        "editedLines": 2,
+        "detected": [
+          "D01",
+          "D02",
+          "D03",
+          "D04",
+          "D05",
+          "D06",
+          "D07",
+          "D08"
+        ],
+        "timeCorrelation": -0.034355666292413115,
+        "roi": {
+          "benefit": 1383.2,
+          "cost": 496.8,
+          "net": 886.4000000000001,
+          "roi": 178.42190016103063
+        },
+        "sensitivity": [
+          {
+            "runs": 4,
+            "benefit": 821.6,
+            "cost": 403.2,
+            "net": 418.40000000000003,
+            "roi": 103.76984126984128
+          },
+          {
+            "runs": 8,
+            "benefit": 1383.2,
+            "cost": 496.8,
+            "net": 886.4000000000001,
+            "roi": 178.42190016103063
+          },
+          {
+            "runs": 16,
+            "benefit": 2506.4,
+            "cost": 684,
+            "net": 1822.4,
+            "roi": 266.4327485380117
+          }
+        ]
+      },
+      {
+        "id": "jasmine",
+        "label": "Jasmine",
+        "channel": "API HTTP",
+        "development": {
+          "mean": 1.571458333333491,
+          "variance": 0.13875340446956178,
+          "median": 1.4305499999991298,
+          "p95": 2.118039999998836
+        },
+        "maintenance": {
+          "mean": 1.3504166666671154,
+          "variance": 0.154644116060616,
+          "median": 1.1770999999989726,
+          "p95": 1.9650650000012313
+        },
+        "editedLines": 2,
+        "detected": [
+          "D01",
+          "D02",
+          "D03",
+          "D04",
+          "D05",
+          "D06"
+        ],
+        "timeCorrelation": 0.8851470971076623,
+        "roi": {
+          "benefit": 1318.2,
+          "cost": 589.2,
+          "net": 729,
+          "roi": 123.72708757637474
+        },
+        "sensitivity": [
+          {
+            "runs": 4,
+            "benefit": 756.6,
+            "cost": 526.8,
+            "net": 229.80000000000007,
+            "roi": 43.621867881548994
+          },
+          {
+            "runs": 8,
+            "benefit": 1318.2,
+            "cost": 589.2,
+            "net": 729,
+            "roi": 123.72708757637474
+          },
+          {
+            "runs": 16,
+            "benefit": 2441.4,
+            "cost": 714.0000000000001,
+            "net": 1727.4,
+            "roi": 241.93277310924367
+          }
+        ]
+      },
+      {
+        "id": "selenium",
+        "label": "Selenium WebDriver",
+        "channel": "Navegador",
+        "development": {
+          "mean": 60.34696666666696,
+          "variance": 889.734667433385,
+          "median": 49.47479999999814,
+          "p95": 107.40202500000136
+        },
+        "maintenance": {
+          "mean": 87.05409999999983,
+          "variance": 6555.8909265654665,
+          "median": 51.73334999999952,
+          "p95": 257.7313900000001
+        },
+        "editedLines": 1,
+        "detected": [
+          "D01",
+          "D02",
+          "D03",
+          "D04",
+          "D05",
+          "D06",
+          "D07",
+          "D08"
+        ],
+        "timeCorrelation": 0.017816090253171418,
+        "roi": {
+          "benefit": 1383.2,
+          "cost": 843.6,
+          "net": 539.6,
+          "roi": 63.96396396396396
+        },
+        "sensitivity": [
+          {
+            "runs": 4,
+            "benefit": 821.6,
+            "cost": 718.8000000000001,
+            "net": 102.79999999999995,
+            "roi": 14.30161380077907
+          },
+          {
+            "runs": 8,
+            "benefit": 1383.2,
+            "cost": 843.6,
+            "net": 539.6,
+            "roi": 63.96396396396396
+          },
+          {
+            "runs": 16,
+            "benefit": 2506.4,
+            "cost": 1093.2,
+            "net": 1413.2,
+            "roi": 129.2718624222466
+          }
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "field": "developmentMs",
+        "a": "codeless",
+        "b": "jasmine",
+        "difference": 49.08303333333364,
+        "p": 0.00048828125,
+        "exact": true,
+        "adjustedP": 0.00439453125
+      },
+      {
+        "field": "developmentMs",
+        "a": "jasmine",
+        "b": "selenium",
+        "difference": -58.77550833333347,
+        "p": 0.00048828125,
+        "exact": true,
+        "adjustedP": 0.00439453125
+      },
+      {
+        "field": "maintenanceMs",
+        "a": "codeless",
+        "b": "jasmine",
+        "difference": 45.752333333333354,
+        "p": 0.00048828125,
+        "exact": true,
+        "adjustedP": 0.00439453125
+      },
+      {
+        "field": "maintenanceMs",
+        "a": "jasmine",
+        "b": "selenium",
+        "difference": -85.70368333333272,
+        "p": 0.00048828125,
+        "exact": true,
+        "adjustedP": 0.00439453125
+      },
+      {
+        "field": "detected",
+        "a": "codeless",
+        "b": "jasmine",
+        "difference": 0.75,
+        "p": 0.015625,
+        "exact": true,
+        "adjustedP": 0.078125
+      },
+      {
+        "field": "detected",
+        "a": "jasmine",
+        "b": "selenium",
+        "difference": -0.75,
+        "p": 0.015625,
+        "exact": true,
+        "adjustedP": 0.078125
+      },
+      {
+        "field": "maintenanceMs",
+        "a": "codeless",
+        "b": "selenium",
+        "difference": -39.951349999999366,
+        "p": 0.05712890625,
+        "exact": true,
+        "adjustedP": 0.17138671875
+      },
+      {
+        "field": "developmentMs",
+        "a": "codeless",
+        "b": "selenium",
+        "difference": -9.692474999999831,
+        "p": 0.4443359375,
+        "exact": true,
+        "adjustedP": 0.888671875
+      },
+      {
+        "field": "detected",
+        "a": "codeless",
+        "b": "selenium",
+        "difference": 0,
+        "p": 1,
+        "exact": true,
+        "adjustedP": 1
+      }
+    ],
+    "assumptions": {
+      "currency": "USD",
+      "hourlyRate": 18,
+      "runsPerWeek": 8,
+      "manualMinutesPerRun": 18,
+      "avoidableEscapes": 4,
+      "valuePerEscapedDefect": 65,
+      "sensitivityRuns": [
+        4,
+        8,
+        16
+      ],
+      "tools": {
+        "codeless": {
+          "setupHours": 10,
+          "maintenanceHoursPerMonth": 1.2,
+          "reviewerMinutesPerRun": 3,
+          "monthlyToolBudget": 0
+        },
+        "jasmine": {
+          "setupHours": 15,
+          "maintenanceHoursPerMonth": 1.8,
+          "reviewerMinutesPerRun": 2,
+          "monthlyToolBudget": 0
+        },
+        "selenium": {
+          "setupHours": 18,
+          "maintenanceHoursPerMonth": 2.5,
+          "reviewerMinutesPerRun": 4,
+          "monthlyToolBudget": 0
+        }
+      }
+    },
+    "faults": [
+      {
+        "id": "D01",
+        "label": "Recargo Insular + Expreso",
+        "channel": "negocio"
+      },
+      {
+        "id": "D02",
+        "label": "Recargo frágil con peso alto",
+        "channel": "negocio"
+      },
+      {
+        "id": "D03",
+        "label": "Seguro omitido",
+        "channel": "negocio"
+      },
+      {
+        "id": "D04",
+        "label": "Plazo insular",
+        "channel": "negocio"
+      },
+      {
+        "id": "D05",
+        "label": "Plazo programado en Amazonía",
+        "channel": "negocio"
+      },
+      {
+        "id": "D06",
+        "label": "Triple interacción insular",
+        "channel": "negocio"
+      },
+      {
+        "id": "D07",
+        "label": "Visualización del precio frágil",
+        "channel": "interfaz"
+      },
+      {
+        "id": "D08",
+        "label": "Visualización del plazo exprés",
+        "channel": "interfaz"
+      }
+    ]
+  },
+  "reliability": {
+    "horizons": [
+      25,
+      50,
+      100,
+      250
+    ],
+    "coefficients": [
+      -3.0294864639425136,
+      0.7920585954059577,
+      1.7811559848315632,
+      -0.5313762060948642
+    ],
+    "logWeight": 0.1,
+    "history": [
+      {
+        "module": "búsqueda",
+        "window": 1,
+        "exposure": 45,
+        "failures": 4,
+        "criticalShare": 0.35555555555555557,
+        "complexity": 4
+      },
+      {
+        "module": "cotizador",
+        "window": 1,
+        "exposure": 48,
+        "failures": 8,
+        "criticalShare": 0.3958333333333333,
+        "complexity": 10
+      },
+      {
+        "module": "API",
+        "window": 1,
+        "exposure": 41,
+        "failures": 8,
+        "criticalShare": 0.6341463414634146,
+        "complexity": 11
+      },
+      {
+        "module": "búsqueda",
+        "window": 2,
+        "exposure": 53,
+        "failures": 1,
+        "criticalShare": 0.33962264150943394,
+        "complexity": 4
+      },
+      {
+        "module": "cotizador",
+        "window": 2,
+        "exposure": 47,
+        "failures": 3,
+        "criticalShare": 0.40425531914893614,
+        "complexity": 10
+      },
+      {
+        "module": "API",
+        "window": 2,
+        "exposure": 54,
+        "failures": 18,
+        "criticalShare": 0.5555555555555556,
+        "complexity": 11
+      },
+      {
+        "module": "búsqueda",
+        "window": 3,
+        "exposure": 52,
+        "failures": 6,
+        "criticalShare": 0.3076923076923077,
+        "complexity": 4
+      },
+      {
+        "module": "cotizador",
+        "window": 3,
+        "exposure": 49,
+        "failures": 6,
+        "criticalShare": 0.3469387755102041,
+        "complexity": 10
+      },
+      {
+        "module": "API",
+        "window": 3,
+        "exposure": 47,
+        "failures": 6,
+        "criticalShare": 0.425531914893617,
+        "complexity": 11
+      },
+      {
+        "module": "búsqueda",
+        "window": 4,
+        "exposure": 51,
+        "failures": 0,
+        "criticalShare": 0.2549019607843137,
+        "complexity": 4
+      },
+      {
+        "module": "cotizador",
+        "window": 4,
+        "exposure": 61,
+        "failures": 5,
+        "criticalShare": 0.29508196721311475,
+        "complexity": 10
+      },
+      {
+        "module": "API",
+        "window": 4,
+        "exposure": 55,
+        "failures": 11,
+        "criticalShare": 0.45454545454545453,
+        "complexity": 11
+      },
+      {
+        "module": "búsqueda",
+        "window": 5,
+        "exposure": 59,
+        "failures": 1,
+        "criticalShare": 0.2033898305084746,
+        "complexity": 4
+      },
+      {
+        "module": "cotizador",
+        "window": 5,
+        "exposure": 64,
+        "failures": 4,
+        "criticalShare": 0.296875,
+        "complexity": 10
+      },
+      {
+        "module": "API",
+        "window": 5,
+        "exposure": 66,
+        "failures": 8,
+        "criticalShare": 0.5606060606060606,
+        "complexity": 11
+      },
+      {
+        "module": "búsqueda",
+        "window": 6,
+        "exposure": 65,
+        "failures": 0,
+        "criticalShare": 0.046153846153846156,
+        "complexity": 4
+      },
+      {
+        "module": "cotizador",
+        "window": 6,
+        "exposure": 67,
+        "failures": 6,
+        "criticalShare": 0.3880597014925373,
+        "complexity": 10
+      },
+      {
+        "module": "API",
+        "window": 6,
+        "exposure": 63,
+        "failures": 7,
+        "criticalShare": 0.6349206349206349,
+        "complexity": 11
+      },
+      {
+        "module": "búsqueda",
+        "window": 7,
+        "exposure": 70,
+        "failures": 2,
+        "criticalShare": 0.11428571428571428,
+        "complexity": 4
+      },
+      {
+        "module": "cotizador",
+        "window": 7,
+        "exposure": 73,
+        "failures": 5,
+        "criticalShare": 0.3835616438356164,
+        "complexity": 10
+      },
+      {
+        "module": "API",
+        "window": 7,
+        "exposure": 69,
+        "failures": 10,
+        "criticalShare": 0.7391304347826086,
+        "complexity": 11
+      },
+      {
+        "module": "búsqueda",
+        "window": 8,
+        "exposure": 74,
+        "failures": 1,
+        "criticalShare": 0.21621621621621623,
+        "complexity": 4
+      },
+      {
+        "module": "cotizador",
+        "window": 8,
+        "exposure": 70,
+        "failures": 4,
+        "criticalShare": 0.42857142857142855,
+        "complexity": 10
+      },
+      {
+        "module": "API",
+        "window": 8,
+        "exposure": 69,
+        "failures": 12,
+        "criticalShare": 0.7681159420289855,
+        "complexity": 11
+      },
+      {
+        "module": "búsqueda",
+        "window": 9,
+        "exposure": 77,
+        "failures": 3,
+        "criticalShare": 0.3246753246753247,
+        "complexity": 4
+      },
+      {
+        "module": "cotizador",
+        "window": 9,
+        "exposure": 76,
+        "failures": 2,
+        "criticalShare": 0.47368421052631576,
+        "complexity": 10
+      },
+      {
+        "module": "API",
+        "window": 9,
+        "exposure": 76,
+        "failures": 9,
+        "criticalShare": 0.631578947368421,
+        "complexity": 11
+      },
+      {
+        "module": "búsqueda",
+        "window": 10,
+        "exposure": 76,
+        "failures": 4,
+        "criticalShare": 0.32894736842105265,
+        "complexity": 4
+      },
+      {
+        "module": "cotizador",
+        "window": 10,
+        "exposure": 75,
+        "failures": 3,
+        "criticalShare": 0.4266666666666667,
+        "complexity": 10
+      },
+      {
+        "module": "API",
+        "window": 10,
+        "exposure": 83,
+        "failures": 6,
+        "criticalShare": 0.5060240963855421,
+        "complexity": 11
+      },
+      {
+        "module": "búsqueda",
+        "window": 11,
+        "exposure": 89,
+        "failures": 4,
+        "criticalShare": 0.30337078651685395,
+        "complexity": 4
+      },
+      {
+        "module": "cotizador",
+        "window": 11,
+        "exposure": 88,
+        "failures": 3,
+        "criticalShare": 0.3068181818181818,
+        "complexity": 10
+      },
+      {
+        "module": "API",
+        "window": 11,
+        "exposure": 87,
+        "failures": 9,
+        "criticalShare": 0.4827586206896552,
+        "complexity": 11
+      },
+      {
+        "module": "búsqueda",
+        "window": 12,
+        "exposure": 86,
+        "failures": 1,
+        "criticalShare": 0.12790697674418605,
+        "complexity": 4
+      },
+      {
+        "module": "cotizador",
+        "window": 12,
+        "exposure": 93,
+        "failures": 4,
+        "criticalShare": 0.26881720430107525,
+        "complexity": 10
+      },
+      {
+        "module": "API",
+        "window": 12,
+        "exposure": 83,
+        "failures": 3,
+        "criticalShare": 0.42168674698795183,
+        "complexity": 11
+      },
+      {
+        "module": "búsqueda",
+        "window": 13,
+        "exposure": 93,
+        "failures": 0,
+        "criticalShare": 0.08602150537634409,
+        "complexity": 4
+      },
+      {
+        "module": "cotizador",
+        "window": 13,
+        "exposure": 93,
+        "failures": 1,
+        "criticalShare": 0.26881720430107525,
+        "complexity": 10
+      },
+      {
+        "module": "API",
+        "window": 13,
+        "exposure": 95,
+        "failures": 1,
+        "criticalShare": 0.5263157894736842,
+        "complexity": 11
+      },
+      {
+        "module": "búsqueda",
+        "window": 14,
+        "exposure": 99,
+        "failures": 0,
+        "criticalShare": 0.1414141414141414,
+        "complexity": 4
+      },
+      {
+        "module": "cotizador",
+        "window": 14,
+        "exposure": 98,
+        "failures": 5,
+        "criticalShare": 0.32653061224489793,
+        "complexity": 10
+      },
+      {
+        "module": "API",
+        "window": 14,
+        "exposure": 97,
+        "failures": 10,
+        "criticalShare": 0.6701030927835051,
+        "complexity": 11
+      },
+      {
+        "module": "búsqueda",
+        "window": 15,
+        "exposure": 107,
+        "failures": 1,
+        "criticalShare": 0.14018691588785046,
+        "complexity": 4
+      },
+      {
+        "module": "cotizador",
+        "window": 15,
+        "exposure": 95,
+        "failures": 6,
+        "criticalShare": 0.45263157894736844,
+        "complexity": 10
+      },
+      {
+        "module": "API",
+        "window": 15,
+        "exposure": 102,
+        "failures": 13,
+        "criticalShare": 0.6470588235294118,
+        "complexity": 11
+      },
+      {
+        "module": "búsqueda",
+        "window": 16,
+        "exposure": 102,
+        "failures": 5,
+        "criticalShare": 0.28431372549019607,
+        "complexity": 4
+      },
+      {
+        "module": "cotizador",
+        "window": 16,
+        "exposure": 106,
+        "failures": 3,
+        "criticalShare": 0.5471698113207547,
+        "complexity": 10
+      },
+      {
+        "module": "API",
+        "window": 16,
+        "exposure": 111,
+        "failures": 14,
+        "criticalShare": 0.7387387387387387,
+        "complexity": 11
+      },
+      {
+        "module": "búsqueda",
+        "window": 17,
+        "exposure": 109,
+        "failures": 1,
+        "criticalShare": 0.3394495412844037,
+        "complexity": 4
+      },
+      {
+        "module": "cotizador",
+        "window": 17,
+        "exposure": 113,
+        "failures": 3,
+        "criticalShare": 0.4690265486725664,
+        "complexity": 10
+      },
+      {
+        "module": "API",
+        "window": 17,
+        "exposure": 103,
+        "failures": 2,
+        "criticalShare": 0.5728155339805825,
+        "complexity": 11
+      },
+      {
+        "module": "búsqueda",
+        "window": 18,
+        "exposure": 115,
+        "failures": 4,
+        "criticalShare": 0.3826086956521739,
+        "complexity": 4
+      },
+      {
+        "module": "cotizador",
+        "window": 18,
+        "exposure": 109,
+        "failures": 6,
+        "criticalShare": 0.42201834862385323,
+        "complexity": 10
+      },
+      {
+        "module": "API",
+        "window": 18,
+        "exposure": 114,
+        "failures": 4,
+        "criticalShare": 0.4824561403508772,
+        "complexity": 11
+      },
+      {
+        "module": "búsqueda",
+        "window": 19,
+        "exposure": 117,
+        "failures": 1,
+        "criticalShare": 0.4188034188034188,
+        "complexity": 4
+      },
+      {
+        "module": "cotizador",
+        "window": 19,
+        "exposure": 123,
+        "failures": 2,
+        "criticalShare": 0.35772357723577236,
+        "complexity": 10
+      },
+      {
+        "module": "API",
+        "window": 19,
+        "exposure": 119,
+        "failures": 5,
+        "criticalShare": 0.42857142857142855,
+        "complexity": 11
+      },
+      {
+        "module": "búsqueda",
+        "window": 20,
+        "exposure": 123,
+        "failures": 2,
+        "criticalShare": 0.13821138211382114,
+        "complexity": 4
+      },
+      {
+        "module": "cotizador",
+        "window": 20,
+        "exposure": 127,
+        "failures": 4,
+        "criticalShare": 0.33070866141732286,
+        "complexity": 10
+      },
+      {
+        "module": "API",
+        "window": 20,
+        "exposure": 117,
+        "failures": 7,
+        "criticalShare": 0.47863247863247865,
+        "complexity": 11
+      }
+    ],
+    "calibration": [
+      {
+        "module": "búsqueda",
+        "window": 13,
+        "exposure": 93,
+        "failures": 0,
+        "criticalShare": 0.08602150537634409,
+        "complexity": 4,
+        "log": 1.9991661257529323,
+        "profile": 1.6176707830180452,
+        "baseline": 3.533434650455927
+      },
+      {
+        "module": "cotizador",
+        "window": 13,
+        "exposure": 93,
+        "failures": 1,
+        "criticalShare": 0.26881720430107525,
+        "complexity": 10,
+        "log": 3.001601330628546,
+        "profile": 4.22577112465275,
+        "baseline": 3.490990990990991
+      },
+      {
+        "module": "API",
+        "window": 13,
+        "exposure": 95,
+        "failures": 1,
+        "criticalShare": 0.5263157894736842,
+        "complexity": 11,
+        "log": 6.857371117067004,
+        "profile": 6.9938199357995465,
+        "baseline": 7.916666666666666
+      },
+      {
+        "module": "búsqueda",
+        "window": 14,
+        "exposure": 99,
+        "failures": 0,
+        "criticalShare": 0.1414141414141414,
+        "complexity": 4,
+        "log": 1.5599744476954704,
+        "profile": 1.5658139212639868,
+        "baseline": 2.726086956521739
+      },
+      {
+        "module": "cotizador",
+        "window": 14,
+        "exposure": 98,
+        "failures": 5,
+        "criticalShare": 0.32653061224489793,
+        "complexity": 10,
+        "log": 2.6241261631760437,
+        "profile": 4.045476878539386,
+        "baseline": 3.2199999999999998
+      },
+      {
+        "module": "API",
+        "window": 14,
+        "exposure": 97,
+        "failures": 10,
+        "criticalShare": 0.6701030927835051,
+        "complexity": 11,
+        "log": 5.55579749735179,
+        "profile": 7.672294377191994,
+        "baseline": 5.419770773638969
+      },
+      {
+        "module": "búsqueda",
+        "window": 15,
+        "exposure": 107,
+        "failures": 1,
+        "criticalShare": 0.14018691588785046,
+        "complexity": 4,
+        "log": 1.3095466227821362,
+        "profile": 1.5704777693036223,
+        "baseline": 1.5991847826086958
+      },
+      {
+        "module": "cotizador",
+        "window": 15,
+        "exposure": 95,
+        "failures": 6,
+        "criticalShare": 0.45263157894736844,
+        "complexity": 10,
+        "log": 2.6053738980821493,
+        "profile": 4.788406566692475,
+        "baseline": 3.4383378016085793
+      },
+      {
+        "module": "API",
+        "window": 15,
+        "exposure": 102,
+        "failures": 13,
+        "criticalShare": 0.6470588235294118,
+        "complexity": 11,
+        "log": 5.960359109182576,
+        "profile": 7.76018521088323,
+        "baseline": 6.603305785123967
+      }
+    ],
+    "backtest": [
+      {
+        "module": "búsqueda",
+        "window": 16,
+        "exposure": 102,
+        "failures": 5,
+        "criticalShare": 0.28431372549019607,
+        "complexity": 4,
+        "log": 1.1184199844353202,
+        "profile": 1.912649822357137,
+        "baseline": 0.660621761658031,
+        "predicted": 1.8332268385649553
+      },
+      {
+        "module": "cotizador",
+        "window": 16,
+        "exposure": 106,
+        "failures": 3,
+        "criticalShare": 0.5471698113207547,
+        "complexity": 10,
+        "log": 3.12238831773152,
+        "profile": 6.533974212930182,
+        "baseline": 4.602631578947369,
+        "predicted": 6.192815623410316
+      },
+      {
+        "module": "API",
+        "window": 16,
+        "exposure": 111,
+        "failures": 14,
+        "criticalShare": 0.7387387387387387,
+        "complexity": 11,
+        "log": 6.970543192328165,
+        "profile": 10.475272475925484,
+        "baseline": 8.075396825396824,
+        "predicted": 10.124799547565752
+      },
+      {
+        "module": "búsqueda",
+        "window": 17,
+        "exposure": 109,
+        "failures": 1,
+        "criticalShare": 0.3394495412844037,
+        "complexity": 4,
+        "log": 1.5963037019705268,
+        "profile": 2.4381277213869916,
+        "baseline": 1.7624378109452736,
+        "predicted": 2.3539453194453452
+      },
+      {
+        "module": "cotizador",
+        "window": 17,
+        "exposure": 113,
+        "failures": 3,
+        "criticalShare": 0.4690265486725664,
+        "complexity": 10,
+        "log": 3.1267699988727884,
+        "profile": 5.99921882788934,
+        "baseline": 4.456743002544529,
+        "predicted": 5.711973944987685
+      },
+      {
+        "module": "API",
+        "window": 17,
+        "exposure": 103,
+        "failures": 2,
+        "criticalShare": 0.5728155339805825,
+        "complexity": 11,
+        "log": 7.075512865110113,
+        "profile": 7.1200548536545245,
+        "baseline": 9.767241379310345,
+        "predicted": 7.115600654800083
+      },
+      {
+        "module": "búsqueda",
+        "window": 18,
+        "exposure": 115,
+        "failures": 4,
+        "criticalShare": 0.3826086956521739,
+        "complexity": 4,
+        "log": 1.49195394379268,
+        "profile": 2.4706590002353916,
+        "baseline": 2.063397129186603,
+        "predicted": 2.372788494591121
+      },
+      {
+        "module": "cotizador",
+        "window": 18,
+        "exposure": 109,
+        "failures": 6,
+        "criticalShare": 0.42201834862385323,
+        "complexity": 10,
+        "log": 2.797284759929923,
+        "profile": 4.759757371336071,
+        "baseline": 4.61864406779661,
+        "predicted": 4.563510110195456
+      },
+      {
+        "module": "API",
+        "window": 18,
+        "exposure": 114,
+        "failures": 4,
+        "criticalShare": 0.4824561403508772,
+        "complexity": 11,
+        "log": 6.637893564267699,
+        "profile": 5.9654913988259395,
+        "baseline": 10.876811594202898,
+        "predicted": 6.032731615370116
+      },
+      {
+        "module": "búsqueda",
+        "window": 19,
+        "exposure": 117,
+        "failures": 1,
+        "criticalShare": 0.4188034188034188,
+        "complexity": 4,
+        "log": 1.8045914551313658,
+        "profile": 2.7369845820509777,
+        "baseline": 3.1002304147465436,
+        "predicted": 2.6437452693590164
+      },
+      {
+        "module": "cotizador",
+        "window": 19,
+        "exposure": 123,
+        "failures": 2,
+        "criticalShare": 0.35772357723577236,
+        "complexity": 10,
+        "log": 3.316676492474471,
+        "profile": 4.6656654709792935,
+        "baseline": 5.366745283018868,
+        "predicted": 4.530766573128812
+      },
+      {
+        "module": "API",
+        "window": 19,
+        "exposure": 119,
+        "failures": 5,
+        "criticalShare": 0.42857142857142855,
+        "complexity": 11,
+        "log": 6.137684159254263,
+        "profile": 5.485125099488811,
+        "baseline": 9.249419953596288,
+        "predicted": 5.550381005465356
+      },
+      {
+        "module": "búsqueda",
+        "window": 20,
+        "exposure": 123,
+        "failures": 2,
+        "criticalShare": 0.13821138211382114,
+        "complexity": 4,
+        "log": 1.6636118331716077,
+        "profile": 1.5765188006426443,
+        "baseline": 3.1858108108108105,
+        "predicted": 1.5852281038955407
+      },
+      {
+        "module": "cotizador",
+        "window": 20,
+        "exposure": 127,
+        "failures": 4,
+        "criticalShare": 0.33070866141732286,
+        "complexity": 10,
+        "log": 3.083882879199507,
+        "profile": 4.3026742823381445,
+        "baseline": 4.074115044247788,
+        "predicted": 4.180795142024281
+      },
+      {
+        "module": "API",
+        "window": 20,
+        "exposure": 117,
+        "failures": 7,
+        "criticalShare": 0.47863247863247865,
+        "complexity": 11,
+        "log": 5.5814482690157945,
+        "profile": 5.5557930241777935,
+        "baseline": 6.659598214285714,
+        "predicted": 5.558358548661594
+      }
+    ],
+    "modules": [
+      {
+        "module": "búsqueda",
+        "complexity": 4,
+        "criticalShare": 0.3197682594634544,
+        "predictions": [
+          {
+            "exposure": 25,
+            "log": 0.3369336099364588,
+            "profile": 0.44135827758661744,
+            "baseline": 0.456989247311828,
+            "lambda": 0.4309158108216016,
+            "reliability": 0.6499136241656279,
+            "lower": 0,
+            "upper": 2
+          },
+          {
+            "exposure": 50,
+            "log": 0.6701784011513752,
+            "profile": 0.8827165551732349,
+            "baseline": 0.913978494623656,
+            "lambda": 0.8614627397710489,
+            "reliability": 0.4225435587901075,
+            "lower": 0,
+            "upper": 3
+          },
+          {
+            "exposure": 100,
+            "log": 1.3259185511712843,
+            "profile": 1.7654331103464698,
+            "baseline": 1.827956989247312,
+            "lambda": 1.721481654428951,
+            "reliability": 0.17880103021527044,
+            "lower": 0,
+            "upper": 4
+          },
+          {
+            "exposure": 250,
+            "log": 3.2124140049754644,
+            "profile": 4.413582775866175,
+            "baseline": 4.56989247311828,
+            "lambda": 4.293465898777104,
+            "reliability": 0.013657507633415125,
+            "lower": 1,
+            "upper": 8
+          }
+        ],
+        "observedFailures": 41,
+        "mae": 1.6412894303505492,
+        "baselineMae": 2.064892029131599
+      },
+      {
+        "module": "cotizador",
+        "complexity": 10,
+        "criticalShare": 0.3948692839873787,
+        "predictions": [
+          {
+            "exposure": 25,
+            "log": 0.6050928692013571,
+            "profile": 0.9421156475383411,
+            "baseline": 0.8192389006342495,
+            "lambda": 0.9084133697046427,
+            "reliability": 0.40316338808654223,
+            "lower": 0,
+            "upper": 3
+          },
+          {
+            "exposure": 50,
+            "log": 1.2030343620299249,
+            "profile": 1.8842312950766822,
+            "baseline": 1.638477801268499,
+            "lambda": 1.8161116017720065,
+            "reliability": 0.16265699805143577,
+            "lower": 0,
+            "upper": 4
+          },
+          {
+            "exposure": 100,
+            "log": 2.378125697903343,
+            "profile": 3.7684625901533644,
+            "baseline": 3.276955602536998,
+            "lambda": 3.6294289009283625,
+            "reliability": 0.026531332102198553,
+            "lower": 1,
+            "upper": 7
+          },
+          {
+            "exposure": 250,
+            "log": 5.748013069805651,
+            "profile": 9.42115647538341,
+            "baseline": 8.192389006342495,
+            "lambda": 9.053842134825635,
+            "reliability": 0.00011694087008257386,
+            "lower": 4,
+            "upper": 14
+          }
+        ],
+        "observedFailures": 83,
+        "mae": 2.0105682346711276,
+        "baselineMae": 1.5763181681923888
+      },
+      {
+        "module": "API",
+        "complexity": 11,
+        "criticalShare": 0.49061889538384174,
+        "predictions": [
+          {
+            "exposure": 25,
+            "log": 1.1861245069821393,
+            "profile": 1.197020866282598,
+            "baseline": 1.0187224669603523,
+            "lambda": 1.1959312303525522,
+            "reliability": 0.30242219828235517,
+            "lower": 0,
+            "upper": 3
+          },
+          {
+            "exposure": 50,
+            "log": 2.3578863180086955,
+            "profile": 2.394041732565196,
+            "baseline": 2.0374449339207046,
+            "lambda": 2.390426191109546,
+            "reliability": 0.09159064044143939,
+            "lower": 0,
+            "upper": 5
+          },
+          {
+            "exposure": 100,
+            "log": 4.6596843676285005,
+            "profile": 4.788083465130392,
+            "baseline": 4.074889867841409,
+            "lambda": 4.775243555380203,
+            "reliability": 0.008436029196923411,
+            "lower": 2,
+            "upper": 9
+          },
+          {
+            "exposure": 250,
+            "log": 11.253741990156271,
+            "profile": 11.97020866282598,
+            "baseline": 10.187224669603523,
+            "lambda": 11.89856199555901,
+            "reliability": 0.000006800176463807407,
+            "lower": 7,
+            "upper": 18
+          }
+        ],
+        "observedFailures": 163,
+        "mae": 2.603111035881642,
+        "baselineMae": 5.031695577485398
+      }
+    ],
+    "mae": {
+      "combined": 2.084989566967773,
+      "log": 2.0740450461959834,
+      "profile": 2.099777730324645,
+      "baseline": 2.8909685916031287
+    }
+  }
+}

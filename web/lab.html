@@ -29,7 +29,7 @@
         <h2>Cotizador AA2</h2>
         <form data-quote-form>
           <div id="quote-fields" class="form-grid"></div>
-          <button class="button secondary" type="submit" data-cotizar>Calcular cotización</button>
+          <button class="button secondary" type="submit" data-cotizar disabled>Calcular cotización</button>
         </form>
         <div id="quote-result" class="quote-summary" data-request="0" aria-live="polite" data-state="idle">
           <div><span>Precio total</span><strong data-total>—</strong></div>
@@ -53,13 +53,13 @@
           </div>
         </form>
         <div class="toolbar lab-actions">
-          <button class="button primary" type="button" id="flow-execute">Ejecutar prueba</button>
-          <button class="button secondary" type="button" id="flow-export">Exportar JSON</button>
+          <button class="button primary" type="button" id="flow-execute" disabled>Ejecutar prueba</button>
+          <button class="button secondary" type="button" id="flow-export" disabled>Exportar JSON</button>
           <label class="button secondary import-button">Importar JSON
-            <input id="flow-file" type="file" accept=".json,application/json">
+            <input id="flow-file" type="file" accept=".json,application/json" disabled>
           </label>
         </div>
-        <p id="flow-result" class="notice" role="status">Lista para ejecutar.</p>
+        <p id="flow-result" class="notice" role="status">Preparando el laboratorio…</p>
       </section>
     </div>
   </main>

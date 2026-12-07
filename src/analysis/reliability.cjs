@@ -30,24 +30,25 @@ async function collect() {
         const exposure = 34 + Math.round(4 * window + 13 * draw());
         const profile = [0.23, 0.4, 0.59][moduleIndex] + 0.13 * Math.sin(window * 0.8 + moduleIndex);
         let critical = 0;
-        let failures = 0;
+        const failureAt = [];
         for (let iteration = 0; iteration < exposure; iteration++) {
           const challenging = draw() < profile;
           const activeFault = challenging && draw() < [0.44, 0.54, 0.57][moduleIndex] / (1 + 0.24 * window);
           critical += Number(challenging);
 
+          let failed;
           if (module === 'búsqueda') {
             const target = challenging ? (draw() < 0.5 ? -12 : 18) : (draw() < 0.5 ? 7 : 14);
             const result = search(keyList, target);
             const output = activeFault ? -1 : result;
-            failures += Number(output !== keyList.indexOf(target));
+            failed = output !== keyList.indexOf(target);
           } else if (module === 'cotizador') {
             const group = challenging ? criticalRows : standardRows;
             const input = group[Math.floor(draw() * group.length)];
             const output = quote(input);
             if (activeFault) output.totalCentavos -= 200;
             const reference = expected(input);
-            failures += Number(output.totalCentavos !== reference.totalCentavos || output.diasHabiles !== reference.diasHabiles);
+            failed = output.totalCentavos !== reference.totalCentavos || output.diasHabiles !== reference.diasHabiles;
           } else {
             degraded = activeFault;
             const target = challenging ? 18 : (draw() < 0.5 ? 7 : 12);
@@ -56,10 +57,11 @@ async function collect() {
             const valid = keyList.includes(target)
               ? response.status === 200 && body.clave === target
               : response.status === 404 && body.codigo === 'NO_ENCONTRADO';
-            failures += Number(!valid);
+            failed = !valid;
           }
+          if (failed) failureAt.push(iteration + 1);
         }
-        history.push({ module, window, exposure, failures, criticalShare: critical / exposure,
+        history.push({ module, window, exposure, failures: failureAt.length, failureAt, criticalShare: critical / exposure,
           complexity: sizing[moduleIndex] });
       }
     }

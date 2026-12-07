@@ -1,0 +1,38 @@
+{
+  "product": "SMERFS V",
+  "release": "1993-09-21",
+  "exposureUnit": "operación",
+  "horizon": 50,
+  "modules": [
+    {
+      "module": "búsqueda",
+      "id": "busqueda",
+      "total": 1662,
+      "failures": 41,
+      "inputSha256": "78ba5738792c877c238c257e2bdd1773844f1ad2fb4c6264f07d829d9db5e514",
+      "beta0": 2.7704,
+      "beta1": 1609,
+      "expected50": 0.030602
+    },
+    {
+      "module": "cotizador",
+      "id": "cotizador",
+      "total": 1675,
+      "failures": 83,
+      "inputSha256": "dc95d09f4fc8b4c97cd2d4e08e1593fc4c09eef65f5ffd1949612c5f33d800d9",
+      "beta0": 5.6086,
+      "beta1": 1596,
+      "expected50": 0.030848
+    },
+    {
+      "module": "API",
+      "id": "api",
+      "total": 1651,
+      "failures": 163,
+      "inputSha256": "a5539cfa407cde33607e0d8768a264d13ebb946ff674effb541dcf24a5d56e24",
+      "beta0": 11.003,
+      "beta1": 1645,
+      "expected50": 0.029942
+    }
+  ]
+}

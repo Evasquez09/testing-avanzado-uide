@@ -45,6 +45,7 @@ jobs:
             reports/coverage/
             reports/mutation/
             reports/history/
+            reports/smerfs/
             reports/acts*
             reports/study.json
             reports/dashboard.json

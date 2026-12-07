@@ -62,6 +62,12 @@ La verificación local usa la matriz de ACTS de referencia auditada. Para ejecut
 - **Historial.** Dos campañas controladas con semillas generan los registros. La clasificación de riesgo separa ventanas 1–13 y 14–18. El modelo de confiabilidad ajusta el componente Musa–Okumoto de SMERFS y un perfil Poisson inspirado en FREstimate; el ejecutable comercial de SoftRel requiere acceso comercial. La validación retrospectiva usa las ventanas 16–20 y el alcance es experimental.
 - **Archivos de evidencia.** `reports/logs/` contiene las salidas de consola. `reports/coverage/` y `reports/mutation/` incluyen HTML y JSON. `reports/history/` conserva los registros de las campañas. `reports/dashboard.json` reúne lo mostrado en la interfaz.
 
+### Contraste con SMERFS V
+
+El proyecto incluye una [corrida de referencia con el ejecutable SMERFS V de 1993](data/smerfs-reference.json) sobre los tres módulos. La vista de confiabilidad muestra la predicción de la herramienta histórica junto con la del ajuste local. El pipeline regenera las entradas y comprueba por SHA-256 que la referencia aplica a ese historial. [Salidas de consola de SMERFS V](data/smerfs/).
+
+Para repetir el contraste, genera los archivos con `node scripts/smerfs.cjs`. En una instalación compatible de [SMERFS V](https://www.slingcode.com/smerfs/downloads/), redirige cada entrada `.in` de `reports/smerfs/` a la entrada estándar del programa y guarda la salida con el mismo nombre y extensión `.log`. Ejecuta `node scripts/smerfs.cjs --import` para extraer los parámetros. Se introduce una unidad ordinal por operación mediante la opción de segundos de CPU del programa. Los dos ajustes usan la misma exposición, con distinto tratamiento de los tiempos entre fallas y los conteos agrupados.
+
 ## Continuidad de AA1 y AA2
 
 - [Búsqueda binaria original, commit eee2460](https://github.com/Evasquez09/Investigaci-n-y-Comparaci-n-de-Frameworks/blob/eee246033dcf57fdb38ec63f805569f4e350cd93/busquedaBinaria.js). El contrato original acepta cualquier coincidencia con valores duplicados. El adaptador del catálogo valida claves ordenadas una vez al construir la colección.

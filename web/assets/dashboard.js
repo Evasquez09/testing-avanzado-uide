@@ -195,6 +195,16 @@ let drawReliability = () => {};
 
 function reliability() {
   const forecast = data.reliability;
+  const historicalTool = forecast.smerfs;
+  const contrast = historicalTool
+    ? '<details class="spacer"><summary>Contraste con SMERFS V · 50 operaciones</summary><div class="spacer">'
+      + table(['Módulo', 'SMERFS V', 'Modelo logarítmico local'], historicalTool.modules.map(row => {
+        const own = forecast.modules.find(item => item.module === row.module);
+        const local = own.predictions.find(item => item.exposure === historicalTool.horizon);
+        return [escape(row.module), row.expected50.toFixed(4).replace('.', ','), fmt(local.log)];
+      })) + '<p class="caption">Salida del ejecutable histórico con los intervalos exactos entre fallas. '
+      + 'El modelo local se ajusta sobre los conteos de cada ventana.</p></div></details>'
+    : '';
   view('confiabilidad').innerHTML = panel('Pronóstico por módulo', 'Observaciones de una campaña experimental con fallas inducidas.',
     '<div class="toolbar"><label>Horizonte de operaciones<select id="horizon">'
     + forecast.horizons.map(n => '<option' + (n === 50 ? ' selected' : '') + '>' + n + '</option>').join('')
@@ -212,7 +222,8 @@ function reliability() {
         { label: 'Perfil Poisson', value: forecast.mae.profile, display: fmt(forecast.mae.profile), secondary: true },
         { label: 'Tasa reciente', value: forecast.mae.baseline, display: fmt(forecast.mae.baseline), secondary: true }
       ], Math.max(...Object.values(forecast.mae)))
-      + '<p class="caption">Calibración: ventanas 13–15. Prueba: 16–20. El intervalo del 90 % está condicionado a las tasas ajustadas.</p>') + '</div>';
+      + '<p class="caption">Calibración: ventanas 13–15. Prueba: 16–20. El intervalo del 90 % está condicionado a las tasas ajustadas.</p>'
+      + contrast) + '</div>';
   const refresh = () => {
     const count = Number(document.querySelector('#horizon').value);
     document.querySelector('#forecast-results').innerHTML = table(

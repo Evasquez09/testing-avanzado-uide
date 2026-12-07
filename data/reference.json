@@ -2431,6 +2431,12 @@
         "window": 1,
         "exposure": 45,
         "failures": 4,
+        "failureAt": [
+          2,
+          20,
+          26,
+          30
+        ],
         "criticalShare": 0.35555555555555557,
         "complexity": 4
       },
@@ -2439,6 +2445,16 @@
         "window": 1,
         "exposure": 48,
         "failures": 8,
+        "failureAt": [
+          5,
+          8,
+          15,
+          20,
+          23,
+          25,
+          40,
+          44
+        ],
         "criticalShare": 0.3958333333333333,
         "complexity": 10
       },
@@ -2447,6 +2463,16 @@
         "window": 1,
         "exposure": 41,
         "failures": 8,
+        "failureAt": [
+          1,
+          9,
+          13,
+          17,
+          23,
+          24,
+          27,
+          41
+        ],
         "criticalShare": 0.6341463414634146,
         "complexity": 11
       },
@@ -2455,6 +2481,9 @@
         "window": 2,
         "exposure": 53,
         "failures": 1,
+        "failureAt": [
+          27
+        ],
         "criticalShare": 0.33962264150943394,
         "complexity": 4
       },
@@ -2463,6 +2492,11 @@
         "window": 2,
         "exposure": 47,
         "failures": 3,
+        "failureAt": [
+          24,
+          30,
+          35
+        ],
         "criticalShare": 0.40425531914893614,
         "complexity": 10
       },
@@ -2471,6 +2505,26 @@
         "window": 2,
         "exposure": 54,
         "failures": 18,
+        "failureAt": [
+          1,
+          3,
+          4,
+          5,
+          8,
+          9,
+          11,
+          12,
+          13,
+          14,
+          15,
+          19,
+          21,
+          37,
+          38,
+          42,
+          45,
+          46
+        ],
         "criticalShare": 0.5555555555555556,
         "complexity": 11
       },
@@ -2479,6 +2533,14 @@
         "window": 3,
         "exposure": 52,
         "failures": 6,
+        "failureAt": [
+          27,
+          28,
+          30,
+          33,
+          38,
+          46
+        ],
         "criticalShare": 0.3076923076923077,
         "complexity": 4
       },
@@ -2487,6 +2549,14 @@
         "window": 3,
         "exposure": 49,
         "failures": 6,
+        "failureAt": [
+          4,
+          17,
+          23,
+          29,
+          36,
+          48
+        ],
         "criticalShare": 0.3469387755102041,
         "complexity": 10
       },
@@ -2495,6 +2565,14 @@
         "window": 3,
         "exposure": 47,
         "failures": 6,
+        "failureAt": [
+          2,
+          4,
+          11,
+          13,
+          32,
+          43
+        ],
         "criticalShare": 0.425531914893617,
         "complexity": 11
       },
@@ -2503,6 +2581,7 @@
         "window": 4,
         "exposure": 51,
         "failures": 0,
+        "failureAt": [],
         "criticalShare": 0.2549019607843137,
         "complexity": 4
       },
@@ -2511,6 +2590,13 @@
         "window": 4,
         "exposure": 61,
         "failures": 5,
+        "failureAt": [
+          3,
+          14,
+          16,
+          24,
+          40
+        ],
         "criticalShare": 0.29508196721311475,
         "complexity": 10
       },
@@ -2519,6 +2605,19 @@
         "window": 4,
         "exposure": 55,
         "failures": 11,
+        "failureAt": [
+          9,
+          11,
+          18,
+          27,
+          30,
+          35,
+          36,
+          43,
+          45,
+          47,
+          51
+        ],
         "criticalShare": 0.45454545454545453,
         "complexity": 11
       },
@@ -2527,6 +2626,9 @@
         "window": 5,
         "exposure": 59,
         "failures": 1,
+        "failureAt": [
+          50
+        ],
         "criticalShare": 0.2033898305084746,
         "complexity": 4
       },
@@ -2535,6 +2637,12 @@
         "window": 5,
         "exposure": 64,
         "failures": 4,
+        "failureAt": [
+          33,
+          36,
+          56,
+          61
+        ],
         "criticalShare": 0.296875,
         "complexity": 10
       },
@@ -2543,6 +2651,16 @@
         "window": 5,
         "exposure": 66,
         "failures": 8,
+        "failureAt": [
+          3,
+          6,
+          16,
+          21,
+          25,
+          40,
+          48,
+          58
+        ],
         "criticalShare": 0.5606060606060606,
         "complexity": 11
       },
@@ -2551,6 +2669,7 @@
         "window": 6,
         "exposure": 65,
         "failures": 0,
+        "failureAt": [],
         "criticalShare": 0.046153846153846156,
         "complexity": 4
       },
@@ -2559,6 +2678,14 @@
         "window": 6,
         "exposure": 67,
         "failures": 6,
+        "failureAt": [
+          1,
+          13,
+          16,
+          33,
+          48,
+          53
+        ],
         "criticalShare": 0.3880597014925373,
         "complexity": 10
       },
@@ -2567,6 +2694,15 @@
         "window": 6,
         "exposure": 63,
         "failures": 7,
+        "failureAt": [
+          17,
+          23,
+          25,
+          27,
+          30,
+          39,
+          60
+        ],
         "criticalShare": 0.6349206349206349,
         "complexity": 11
       },
@@ -2575,6 +2711,10 @@
         "window": 7,
         "exposure": 70,
         "failures": 2,
+        "failureAt": [
+          23,
+          34
+        ],
         "criticalShare": 0.11428571428571428,
         "complexity": 4
       },
@@ -2583,6 +2723,13 @@
         "window": 7,
         "exposure": 73,
         "failures": 5,
+        "failureAt": [
+          6,
+          26,
+          50,
+          64,
+          65
+        ],
         "criticalShare": 0.3835616438356164,
         "complexity": 10
       },
@@ -2591,6 +2738,18 @@
         "window": 7,
         "exposure": 69,
         "failures": 10,
+        "failureAt": [
+          8,
+          10,
+          11,
+          12,
+          23,
+          29,
+          32,
+          40,
+          47,
+          49
+        ],
         "criticalShare": 0.7391304347826086,
         "complexity": 11
       },
@@ -2599,6 +2758,9 @@
         "window": 8,
         "exposure": 74,
         "failures": 1,
+        "failureAt": [
+          13
+        ],
         "criticalShare": 0.21621621621621623,
         "complexity": 4
       },
@@ -2607,6 +2769,12 @@
         "window": 8,
         "exposure": 70,
         "failures": 4,
+        "failureAt": [
+          25,
+          32,
+          49,
+          58
+        ],
         "criticalShare": 0.42857142857142855,
         "complexity": 10
       },
@@ -2615,6 +2783,20 @@
         "window": 8,
         "exposure": 69,
         "failures": 12,
+        "failureAt": [
+          4,
+          6,
+          13,
+          23,
+          27,
+          33,
+          35,
+          41,
+          50,
+          55,
+          56,
+          65
+        ],
         "criticalShare": 0.7681159420289855,
         "complexity": 11
       },
@@ -2623,6 +2805,11 @@
         "window": 9,
         "exposure": 77,
         "failures": 3,
+        "failureAt": [
+          14,
+          24,
+          41
+        ],
         "criticalShare": 0.3246753246753247,
         "complexity": 4
       },
@@ -2631,6 +2818,10 @@
         "window": 9,
         "exposure": 76,
         "failures": 2,
+        "failureAt": [
+          30,
+          58
+        ],
         "criticalShare": 0.47368421052631576,
         "complexity": 10
       },
@@ -2639,6 +2830,17 @@
         "window": 9,
         "exposure": 76,
         "failures": 9,
+        "failureAt": [
+          7,
+          18,
+          28,
+          32,
+          40,
+          46,
+          49,
+          64,
+          70
+        ],
         "criticalShare": 0.631578947368421,
         "complexity": 11
       },
@@ -2647,6 +2849,12 @@
         "window": 10,
         "exposure": 76,
         "failures": 4,
+        "failureAt": [
+          37,
+          38,
+          44,
+          73
+        ],
         "criticalShare": 0.32894736842105265,
         "complexity": 4
       },
@@ -2655,6 +2863,11 @@
         "window": 10,
         "exposure": 75,
         "failures": 3,
+        "failureAt": [
+          45,
+          51,
+          63
+        ],
         "criticalShare": 0.4266666666666667,
         "complexity": 10
       },
@@ -2663,6 +2876,14 @@
         "window": 10,
         "exposure": 83,
         "failures": 6,
+        "failureAt": [
+          13,
+          18,
+          35,
+          43,
+          54,
+          81
+        ],
         "criticalShare": 0.5060240963855421,
         "complexity": 11
       },
@@ -2671,6 +2892,12 @@
         "window": 11,
         "exposure": 89,
         "failures": 4,
+        "failureAt": [
+          3,
+          33,
+          45,
+          83
+        ],
         "criticalShare": 0.30337078651685395,
         "complexity": 4
       },
@@ -2679,6 +2906,11 @@
         "window": 11,
         "exposure": 88,
         "failures": 3,
+        "failureAt": [
+          23,
+          37,
+          56
+        ],
         "criticalShare": 0.3068181818181818,
         "complexity": 10
       },
@@ -2687,6 +2919,17 @@
         "window": 11,
         "exposure": 87,
         "failures": 9,
+        "failureAt": [
+          1,
+          4,
+          17,
+          32,
+          36,
+          43,
+          50,
+          62,
+          67
+        ],
         "criticalShare": 0.4827586206896552,
         "complexity": 11
       },
@@ -2695,6 +2938,9 @@
         "window": 12,
         "exposure": 86,
         "failures": 1,
+        "failureAt": [
+          66
+        ],
         "criticalShare": 0.12790697674418605,
         "complexity": 4
       },
@@ -2703,6 +2949,12 @@
         "window": 12,
         "exposure": 93,
         "failures": 4,
+        "failureAt": [
+          2,
+          52,
+          76,
+          83
+        ],
         "criticalShare": 0.26881720430107525,
         "complexity": 10
       },
@@ -2711,6 +2963,11 @@
         "window": 12,
         "exposure": 83,
         "failures": 3,
+        "failureAt": [
+          52,
+          72,
+          81
+        ],
         "criticalShare": 0.42168674698795183,
         "complexity": 11
       },
@@ -2719,6 +2976,7 @@
         "window": 13,
         "exposure": 93,
         "failures": 0,
+        "failureAt": [],
         "criticalShare": 0.08602150537634409,
         "complexity": 4
       },
@@ -2727,6 +2985,9 @@
         "window": 13,
         "exposure": 93,
         "failures": 1,
+        "failureAt": [
+          63
+        ],
         "criticalShare": 0.26881720430107525,
         "complexity": 10
       },
@@ -2735,6 +2996,9 @@
         "window": 13,
         "exposure": 95,
         "failures": 1,
+        "failureAt": [
+          85
+        ],
         "criticalShare": 0.5263157894736842,
         "complexity": 11
       },
@@ -2743,6 +3007,7 @@
         "window": 14,
         "exposure": 99,
         "failures": 0,
+        "failureAt": [],
         "criticalShare": 0.1414141414141414,
         "complexity": 4
       },
@@ -2751,6 +3016,13 @@
         "window": 14,
         "exposure": 98,
         "failures": 5,
+        "failureAt": [
+          13,
+          42,
+          45,
+          61,
+          96
+        ],
         "criticalShare": 0.32653061224489793,
         "complexity": 10
       },
@@ -2759,6 +3031,18 @@
         "window": 14,
         "exposure": 97,
         "failures": 10,
+        "failureAt": [
+          34,
+          35,
+          38,
+          46,
+          48,
+          51,
+          72,
+          75,
+          82,
+          94
+        ],
         "criticalShare": 0.6701030927835051,
         "complexity": 11
       },
@@ -2767,6 +3051,9 @@
         "window": 15,
         "exposure": 107,
         "failures": 1,
+        "failureAt": [
+          76
+        ],
         "criticalShare": 0.14018691588785046,
         "complexity": 4
       },
@@ -2775,6 +3062,14 @@
         "window": 15,
         "exposure": 95,
         "failures": 6,
+        "failureAt": [
+          14,
+          15,
+          28,
+          31,
+          43,
+          73
+        ],
         "criticalShare": 0.45263157894736844,
         "complexity": 10
       },
@@ -2783,6 +3078,21 @@
         "window": 15,
         "exposure": 102,
         "failures": 13,
+        "failureAt": [
+          8,
+          16,
+          19,
+          23,
+          26,
+          35,
+          40,
+          45,
+          50,
+          58,
+          62,
+          95,
+          102
+        ],
         "criticalShare": 0.6470588235294118,
         "complexity": 11
       },
@@ -2791,6 +3101,13 @@
         "window": 16,
         "exposure": 102,
         "failures": 5,
+        "failureAt": [
+          12,
+          35,
+          46,
+          71,
+          92
+        ],
         "criticalShare": 0.28431372549019607,
         "complexity": 4
       },
@@ -2799,6 +3116,11 @@
         "window": 16,
         "exposure": 106,
         "failures": 3,
+        "failureAt": [
+          16,
+          19,
+          89
+        ],
         "criticalShare": 0.5471698113207547,
         "complexity": 10
       },
@@ -2807,6 +3129,22 @@
         "window": 16,
         "exposure": 111,
         "failures": 14,
+        "failureAt": [
+          14,
+          15,
+          27,
+          28,
+          46,
+          52,
+          66,
+          73,
+          76,
+          86,
+          87,
+          97,
+          101,
+          102
+        ],
         "criticalShare": 0.7387387387387387,
         "complexity": 11
       },
@@ -2815,6 +3153,9 @@
         "window": 17,
         "exposure": 109,
         "failures": 1,
+        "failureAt": [
+          60
+        ],
         "criticalShare": 0.3394495412844037,
         "complexity": 4
       },
@@ -2823,6 +3164,11 @@
         "window": 17,
         "exposure": 113,
         "failures": 3,
+        "failureAt": [
+          29,
+          66,
+          93
+        ],
         "criticalShare": 0.4690265486725664,
         "complexity": 10
       },
@@ -2831,6 +3177,10 @@
         "window": 17,
         "exposure": 103,
         "failures": 2,
+        "failureAt": [
+          29,
+          60
+        ],
         "criticalShare": 0.5728155339805825,
         "complexity": 11
       },
@@ -2839,6 +3189,12 @@
         "window": 18,
         "exposure": 115,
         "failures": 4,
+        "failureAt": [
+          16,
+          31,
+          78,
+          108
+        ],
         "criticalShare": 0.3826086956521739,
         "complexity": 4
       },
@@ -2847,6 +3203,14 @@
         "window": 18,
         "exposure": 109,
         "failures": 6,
+        "failureAt": [
+          23,
+          31,
+          57,
+          81,
+          84,
+          109
+        ],
         "criticalShare": 0.42201834862385323,
         "complexity": 10
       },
@@ -2855,6 +3219,12 @@
         "window": 18,
         "exposure": 114,
         "failures": 4,
+        "failureAt": [
+          31,
+          49,
+          95,
+          110
+        ],
         "criticalShare": 0.4824561403508772,
         "complexity": 11
       },
@@ -2863,6 +3233,9 @@
         "window": 19,
         "exposure": 117,
         "failures": 1,
+        "failureAt": [
+          8
+        ],
         "criticalShare": 0.4188034188034188,
         "complexity": 4
       },
@@ -2871,6 +3244,10 @@
         "window": 19,
         "exposure": 123,
         "failures": 2,
+        "failureAt": [
+          17,
+          81
+        ],
         "criticalShare": 0.35772357723577236,
         "complexity": 10
       },
@@ -2879,6 +3256,13 @@
         "window": 19,
         "exposure": 119,
         "failures": 5,
+        "failureAt": [
+          2,
+          9,
+          76,
+          88,
+          90
+        ],
         "criticalShare": 0.42857142857142855,
         "complexity": 11
       },
@@ -2887,6 +3271,10 @@
         "window": 20,
         "exposure": 123,
         "failures": 2,
+        "failureAt": [
+          27,
+          70
+        ],
         "criticalShare": 0.13821138211382114,
         "complexity": 4
       },
@@ -2895,6 +3283,12 @@
         "window": 20,
         "exposure": 127,
         "failures": 4,
+        "failureAt": [
+          14,
+          18,
+          38,
+          48
+        ],
         "criticalShare": 0.33070866141732286,
         "complexity": 10
       },
@@ -2903,6 +3297,15 @@
         "window": 20,
         "exposure": 117,
         "failures": 7,
+        "failureAt": [
+          1,
+          6,
+          25,
+          67,
+          68,
+          101,
+          111
+        ],
         "criticalShare": 0.47863247863247865,
         "complexity": 11
       }
@@ -3347,6 +3750,44 @@
       "log": 2.0740450461959834,
       "profile": 2.099777730324645,
       "baseline": 2.8909685916031287
+    },
+    "smerfs": {
+      "product": "SMERFS V",
+      "release": "1993-09-21",
+      "exposureUnit": "operación",
+      "horizon": 50,
+      "modules": [
+        {
+          "module": "búsqueda",
+          "id": "busqueda",
+          "total": 1662,
+          "failures": 41,
+          "inputSha256": "78ba5738792c877c238c257e2bdd1773844f1ad2fb4c6264f07d829d9db5e514",
+          "beta0": 2.7704,
+          "beta1": 1609,
+          "expected50": 0.030602
+        },
+        {
+          "module": "cotizador",
+          "id": "cotizador",
+          "total": 1675,
+          "failures": 83,
+          "inputSha256": "dc95d09f4fc8b4c97cd2d4e08e1593fc4c09eef65f5ffd1949612c5f33d800d9",
+          "beta0": 5.6086,
+          "beta1": 1596,
+          "expected50": 0.030848
+        },
+        {
+          "module": "API",
+          "id": "api",
+          "total": 1651,
+          "failures": 163,
+          "inputSha256": "a5539cfa407cde33607e0d8768a264d13ebb946ff674effb541dcf24a5d56e24",
+          "beta0": 11.003,
+          "beta1": 1645,
+          "expected50": 0.029942
+        }
+      ]
     }
   }
 }

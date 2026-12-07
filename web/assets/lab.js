@@ -122,3 +122,7 @@ importField.addEventListener('change', async () => {
     importField.value = '';
   }
 });
+
+for (const control of [runButton, importField, document.querySelector('#flow-execute'),
+  document.querySelector('#flow-export')]) control.disabled = false;
+testOutput.textContent = 'Lista para ejecutar.';

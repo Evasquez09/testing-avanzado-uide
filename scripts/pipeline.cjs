@@ -4,6 +4,8 @@ const { join, relative, resolve, sep } = require('node:path');
 const { performance } = require('node:perf_hooks');
 const { build } = require('../src/site.cjs');
 const { parseMatrix, runActs } = require('./acts.cjs');
+const { batches } = require('./smerfs.cjs');
+const smerfsReference = require('../data/smerfs-reference.json');
 const { compare } = require('../src/analysis/study.cjs');
 const { orchestration } = require('../src/analysis/combinations.cjs');
 const { collect, estimate } = require('../src/analysis/reliability.cjs');
@@ -128,7 +130,10 @@ async function main() {
     const reliability = await stage('reliability', 'Modelo predictivo de confiabilidad', async () => {
       const observations = await collect();
       save('history/reliability.json', observations);
-      return estimate(observations);
+      const inputs = batches(observations);
+      const sameHistory = inputs.every(batch => smerfsReference.modules.some(row =>
+        row.id === batch.id && row.inputSha256 === batch.inputSha256));
+      return { ...estimate(observations), smerfs: sameHistory ? smerfsReference : null };
     });
 
     save('pipeline.json', stages);

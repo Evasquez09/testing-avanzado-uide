@@ -10,7 +10,8 @@ async function browser() {
 
 async function openLab(driver, url) {
   await driver.get(url + '/lab.html');
-  await driver.wait(until.elementLocated(By.css('[data-cotizar]')), 5000);
+  const button = await driver.wait(until.elementLocated(By.css('[data-cotizar]')), 5000);
+  await driver.wait(until.elementIsEnabled(button), 5000);
 }
 
 async function selectValues(driver, input) {
